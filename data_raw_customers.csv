@@ -1,0 +1,2026 @@
+customer_id,age,gender,location,signup_date,membership_tier
+1,39.0,Male,Remote/Other,2025-08-02,Bronze
+2,32.0,Male,Remote/Other,2022-08-17,Silver
+3,41.0,Male,Tamale,2022-02-21,Silver
+4,51.0,Male,Accra,2026-02-27,Bronze
+5,,Female,Takoradi,2023-07-18,Bronze
+6,31.0,Female,Remote/Other,2023-05-17,Silver
+7,51.0,Male,Tamale,2023-04-03,Gold
+8,42.0,Other,Lagos,2022-10-13,Gold
+9,29.0,Female,London,2026-02-17,Silver
+10,40.0,Male,Lagos,2022-07-29,Silver
+11,29.0,Male,Tamale,2025-10-17,Bronze
+12,29.0,Female,Kumasi,2026-02-25,Bronze
+13,37.0,Female,Kumasi,2025-01-21,Bronze
+14,16.0,Female,Tamale,2022-06-28,Silver
+15,16.0,Male,Remote/Other,2025-04-24,Bronze
+16,28.0,Male,New York,2024-05-14,Bronze
+17,23.0,Male,Takoradi,2022-03-07,Silver
+18,37.0,Male,Remote/Other,2022-03-03,Silver
+19,24.0,Male,Lagos,2022-07-11,Bronze
+20,18.0,Male,Takoradi,2023-03-24,Bronze
+21,50.0,Female,Lagos,2023-04-22,Bronze
+22,32.0,Female,Tamale,2024-10-31,Bronze
+23,35.0,Male,New York,2025-05-17,Silver
+24,18.0,Female,Lagos,2022-02-24,Bronze
+25,28.0,Male,New York,2025-02-23,Silver
+26,35.0,Female,Remote/Other,2023-02-12,Gold
+27,21.0,Male,Tamale,2026-01-06,Bronze
+28,38.0,Female,London,2025-08-23,Platinum
+29,27.0,Other,Kumasi,2025-12-07,Bronze
+30,31.0,Female,Nairobi,2025-01-21,Bronze
+31,27.0,Male,New York,2024-05-09,Bronze
+32,54.0,Female,London,2023-03-28,Bronze
+33,34.0,Male,London,2024-07-08,Bronze
+34,22.0,Female,New York,2025-04-21,Bronze
+35,43.0,Female,London,2023-07-24,Gold
+36,21.0,Male,Lagos,2022-01-14,Gold
+37,36.0,Female,London,2026-04-04,Silver
+38,16.0,Female,Takoradi,2022-11-23,Bronze
+39,19.0,Male,Lagos,2025-11-30,Silver
+40,36.0,Female,London,2024-05-15,Silver
+41,42.0,Male,Remote/Other,2023-11-28,Gold
+42,36.0,Female,Kumasi,2023-07-24,Gold
+43,33.0,Female,Tamale,2022-11-15,Gold
+44,31.0,Female,London,2023-03-17,Bronze
+45,18.0,Female,Accra,2026-04-13,Silver
+46,26.0,Female,Kumasi,2023-11-21,Bronze
+47,29.0,Male,Remote/Other,2022-07-29,Platinum
+48,46.0,Female,London,2022-07-09,Bronze
+49,38.0,Male,London,2024-02-18,Bronze
+50,16.0,Female,Nairobi,2022-07-18,Bronze
+51,38.0,Male,Takoradi,2024-01-06,Gold
+52,30.0,Male,Takoradi,2023-12-06,Bronze
+53,27.0,Female,Kumasi,2025-05-21,Bronze
+54,41.0,Male,Nairobi,2023-06-26,Platinum
+55,45.0,Female,Tamale,2022-03-30,Gold
+56,44.0,Male,Lagos,2026-02-03,Bronze
+57,25.0,Male,Takoradi,2024-07-29,Bronze
+58,31.0,Female,Nairobi,2025-01-03,Gold
+59,38.0,Male,Takoradi,2022-09-13,Gold
+60,45.0,Male,New York,2024-02-15,Silver
+61,29.0,Female,Remote/Other,2022-06-11,Silver
+62,32.0,Male,Tamale,2025-02-04,Bronze
+63,22.0,Female,Remote/Other,2023-08-24,Gold
+64,21.0,Male,London,2025-07-11,Silver
+65,43.0,Male,Takoradi,2025-06-20,Silver
+66,49.0,Female,London,2024-01-11,Bronze
+67,33.0,Male,Accra,2025-03-28,Gold
+68,45.0,Male,Takoradi,2023-01-29,Silver
+69,38.0,Male,Nairobi,2025-12-13,Bronze
+70,27.0,Male,Tamale,2022-05-23,Silver
+71,38.0,Female,London,2022-04-04,Silver
+72,51.0,Male,Takoradi,2025-09-16,Silver
+73,34.0,Female,Accra,2023-04-12,Silver
+74,51.0,Female,Remote/Other,2026-05-03,Silver
+75,16.0,Male,Nairobi,2023-08-16,Platinum
+76,43.0,Female,New York,2022-06-13,Bronze
+77,35.0,Male,Takoradi,2023-04-22,Bronze
+78,31.0,Other,New York,2022-07-26,Bronze
+79,35.0,Male,Kumasi,2024-02-18,Silver
+80,16.0,Female,Tamale,2023-07-24,Silver
+81,32.0,Female,Takoradi,2024-07-17,Gold
+82,38.0,Male,Accra,2025-07-25,Silver
+83,50.0,Female,London,2024-01-18,Silver
+84,28.0,Female,Kumasi,2022-11-30,Platinum
+85,25.0,Male,Tamale,2024-01-29,Bronze
+86,28.0,Male,Remote/Other,2023-12-29,Gold
+87,44.0,Female,Nairobi,2023-03-06,Bronze
+88,38.0,Female,New York,2025-10-04,Silver
+89,28.0,Other,Kumasi,2023-07-01,Silver
+90,40.0,Female,London,2025-12-08,Silver
+91,35.0,Other,Nairobi,2025-10-31,Bronze
+92,45.0,Female,Remote/Other,2025-08-20,Bronze
+93,26.0,Male,London,2022-05-27,Silver
+94,30.0,Male,Accra,2025-06-01,Gold
+95,30.0,Female,New York,2025-07-24,Bronze
+96,18.0,Female,Takoradi,2022-12-17,Gold
+97,37.0,Male,Kumasi,2024-12-29,Bronze
+98,37.0,Male,Takoradi,2026-02-02,Silver
+99,34.0,Other,Nairobi,2023-05-17,Gold
+100,31.0,Female,Takoradi,2022-12-01,Silver
+101,18.0,Male,Lagos,2024-08-04,Platinum
+102,29.0,Male,Nairobi,2024-02-17,Silver
+103,30.0,Male,New York,2023-07-07,Silver
+104,25.0,Male,London,2025-08-03,Bronze
+105,32.0,Male,New York,2025-11-10,Bronze
+106,38.0,Male,Takoradi,2025-02-14,Bronze
+107,55.0,Female,Tamale,2023-03-26,Silver
+108,36.0,Male,Nairobi,2025-11-03,Bronze
+109,37.0,Female,London,2023-10-27,Bronze
+110,33.0,Female,Remote/Other,2026-04-23,Bronze
+111,16.0,Male,Accra,2026-05-09,Bronze
+112,34.0,Female,New York,2022-04-25,Bronze
+113,35.0,Female,New York,2023-04-15,Gold
+114,61.0,Female,Nairobi,2022-03-07,Gold
+115,32.0,Male,Tamale,2023-10-09,Silver
+116,37.0,Female,Takoradi,2024-04-01,Gold
+117,34.0,Female,Takoradi,2023-07-03,Bronze
+118,21.0,Male,Nairobi,2022-05-16,Gold
+119,47.0,Male,New York,2023-03-09,Bronze
+120,42.0,Female,London,2025-03-07,Bronze
+121,43.0,Female,Accra,2026-01-10,Silver
+122,24.0,Male,Nairobi,2023-10-07,Bronze
+123,49.0,Female,London,2023-03-12,Silver
+124,,Male,London,2025-09-04,Bronze
+125,40.0,Female,Remote/Other,2024-10-19,Gold
+126,58.0,Male,Lagos,2024-03-21,Silver
+127,23.0,Female,Accra,2025-08-09,Bronze
+128,28.0,Male,Kumasi,2024-07-28,Silver
+129,35.0,Male,Tamale,2022-10-20,Bronze
+130,28.0,Male,Lagos,2023-06-27,Silver
+131,17.0,Male,Remote/Other,2022-10-13,Bronze
+132,35.0,Female,Accra,2023-05-21,Silver
+133,22.0,Male,Takoradi,2026-03-06,Silver
+134,39.0,Female,Lagos,2025-02-23,Bronze
+135,24.0,Male,Takoradi,2025-01-08,Platinum
+136,51.0,Male,Tamale,2023-06-23,Gold
+137,25.0,Male,Takoradi,2026-03-10,Silver
+138,,,Tamale,2025-04-12,Silver
+139,43.0,Male,Accra,2024-05-27,Bronze
+140,20.0,Male,New York,2025-04-10,Silver
+141,37.0,Female,Tamale,2024-03-28,Bronze
+142,48.0,Male,London,2024-01-12,Bronze
+143,16.0,Female,Kumasi,2023-03-26,Platinum
+144,36.0,Female,Kumasi,2022-10-11,Silver
+145,37.0,Male,Nairobi,2024-11-09,Bronze
+146,43.0,Male,Kumasi,2024-10-07,Bronze
+147,20.0,Other,Nairobi,2022-07-06,Silver
+148,19.0,Female,Kumasi,2026-03-28,Bronze
+149,40.0,Female,Tamale,2022-04-07,Bronze
+150,37.0,Male,London,2022-08-13,Bronze
+151,37.0,Female,New York,2022-11-10,Silver
+152,38.0,Female,Takoradi,2025-07-09,Silver
+153,27.0,Female,Remote/Other,2022-11-24,Bronze
+154,37.0,Other,Kumasi,2025-10-25,Silver
+155,37.0,Male,New York,2024-05-14,Bronze
+156,26.0,Male,New York,2025-05-06,Silver
+157,55.0,Female,Tamale,2022-05-11,Platinum
+158,39.0,Female,Accra,2024-02-28,Silver
+159,21.0,Male,Accra,2024-02-21,Gold
+160,41.0,Male,Kumasi,2025-05-05,Platinum
+161,23.0,Male,Remote/Other,2024-08-16,Silver
+162,43.0,Male,Kumasi,2024-12-19,Silver
+163,47.0,Female,Kumasi,2023-05-30,Gold
+164,25.0,Female,Nairobi,2025-02-07,Bronze
+165,45.0,Male,London,2022-01-24,Bronze
+166,39.0,Male,London,2025-10-25,Platinum
+167,43.0,Male,Remote/Other,2026-01-16,Silver
+168,55.0,Male,Nairobi,2022-08-23,Bronze
+169,31.0,Female,New York,2025-10-28,Bronze
+170,26.0,Other,Nairobi,2025-01-04,Gold
+171,24.0,Female,Kumasi,2026-03-18,Silver
+172,25.0,Male,Accra,2023-07-01,Silver
+173,33.0,Female,Lagos,2026-04-24,Gold
+174,38.0,Female,Remote/Other,2025-08-05,Silver
+175,37.0,Female,New York,2023-11-28,Silver
+176,43.0,Male,Tamale,2022-08-17,Silver
+177,34.0,Male,Lagos,2023-08-25,Silver
+178,50.0,Male,Lagos,2024-06-09,Silver
+179,31.0,Male,Nairobi,2022-11-20,Bronze
+180,64.0,Male,Takoradi,2024-07-18,Bronze
+181,,,,2022-01-07,Platinum
+182,25.0,Female,Kumasi,2026-01-18,Bronze
+183,22.0,Female,Accra,2026-01-13,Bronze
+184,39.0,Female,Accra,2023-06-24,Silver
+185,32.0,Male,London,2024-10-22,Gold
+186,42.0,Other,Kumasi,2026-04-10,Bronze
+187,39.0,Female,Tamale,2023-01-01,Bronze
+188,33.0,Female,Lagos,2024-11-05,Bronze
+189,25.0,Other,London,2022-08-06,Silver
+190,17.0,Female,Kumasi,2025-07-04,Bronze
+191,29.0,Other,Nairobi,2023-09-04,Bronze
+192,43.0,Male,Accra,2025-08-01,Bronze
+193,36.0,Male,London,2024-11-05,Gold
+194,20.0,Male,Remote/Other,2025-06-01,Bronze
+195,36.0,Male,Lagos,2023-02-12,Bronze
+196,38.0,Male,Lagos,2022-11-10,Silver
+197,24.0,Female,Tamale,2024-02-05,Platinum
+198,36.0,Female,Takoradi,2026-04-11,Silver
+199,35.0,Female,Remote/Other,2022-11-27,Platinum
+200,21.0,Male,Lagos,2025-01-09,Gold
+201,38.0,Female,New York,2026-05-14,Bronze
+202,40.0,Female,Remote/Other,2024-12-22,Silver
+203,46.0,Male,Lagos,2022-01-02,Bronze
+204,46.0,Female,Remote/Other,2025-05-11,Silver
+205,19.0,Male,Kumasi,2023-10-26,Bronze
+206,24.0,Male,Remote/Other,2024-09-27,Bronze
+207,40.0,Female,Tamale,2022-02-09,Gold
+208,40.0,Male,Nairobi,2022-08-18,Bronze
+209,40.0,Male,Nairobi,2024-01-14,Gold
+210,76.0,Female,Nairobi,2023-09-22,Bronze
+211,40.0,Female,Kumasi,2023-05-06,Bronze
+212,46.0,Male,London,2022-04-29,Gold
+213,44.0,Male,Nairobi,2023-05-09,Silver
+214,41.0,Male,Accra,2025-03-07,Silver
+215,31.0,Female,Kumasi,2022-06-11,Bronze
+216,42.0,Male,London,2022-06-25,Silver
+217,25.0,Male,Accra,2026-02-07,Silver
+218,31.0,Other,Accra,2024-09-22,Silver
+219,29.0,Female,Accra,2022-05-22,Silver
+220,35.0,Male,New York,2026-04-07,Platinum
+221,59.0,Female,Tamale,2024-12-26,Silver
+222,16.0,Female,Tamale,2026-04-18,Gold
+223,42.0,Male,Kumasi,2022-09-15,Silver
+224,16.0,Male,Accra,2022-09-20,Silver
+225,29.0,Female,Remote/Other,2025-09-13,Bronze
+226,46.0,Male,London,2024-08-31,Bronze
+227,35.0,Female,Tamale,2025-01-30,Gold
+228,22.0,Male,Nairobi,2022-12-05,Bronze
+229,26.0,Male,Kumasi,2023-06-27,Bronze
+230,41.0,Male,London,2024-12-16,Bronze
+231,26.0,Male,Kumasi,2025-05-27,Bronze
+232,36.0,Male,New York,2024-05-16,Gold
+233,35.0,Male,New York,2023-03-10,Gold
+234,27.0,Female,Accra,2025-01-09,Silver
+235,58.0,Other,New York,2026-03-27,Bronze
+236,41.0,Female,Kumasi,2026-02-03,Silver
+237,16.0,Female,Nairobi,2025-11-13,Silver
+238,36.0,Male,Accra,2023-02-16,Platinum
+239,27.0,Other,Lagos,2025-12-31,Silver
+240,43.0,Male,London,2023-10-01,Bronze
+241,25.0,Other,Accra,2024-03-28,Silver
+242,33.0,Other,Kumasi,2025-10-07,Platinum
+243,40.0,Female,London,2025-08-23,Silver
+244,44.0,Other,Nairobi,2024-02-04,Silver
+245,21.0,Female,Takoradi,2024-06-16,Bronze
+246,30.0,Male,Kumasi,2024-11-25,Silver
+247,29.0,Male,Tamale,2024-07-13,Gold
+248,27.0,Female,Takoradi,2022-09-05,Bronze
+249,53.0,Male,London,2023-05-23,Silver
+250,38.0,Female,New York,2023-04-06,Bronze
+251,20.0,Other,Kumasi,2022-05-12,Bronze
+252,44.0,Male,London,2023-11-24,Bronze
+253,57.0,Female,New York,2022-02-13,Bronze
+254,45.0,Female,Nairobi,2025-04-19,Silver
+255,17.0,Female,Nairobi,2025-02-08,Bronze
+256,29.0,Other,Accra,2023-04-17,Bronze
+257,48.0,Female,Tamale,2025-04-20,Gold
+258,26.0,Other,Accra,2023-03-28,Silver
+259,39.0,Female,Tamale,2022-01-15,Silver
+260,43.0,Male,Kumasi,2022-05-26,Bronze
+261,24.0,Female,Lagos,2025-12-20,Silver
+262,33.0,Female,Remote/Other,2025-07-16,Bronze
+263,16.0,Male,Takoradi,2022-05-01,Gold
+264,23.0,Female,New York,2023-04-14,Bronze
+265,31.0,Female,Takoradi,2022-05-19,Silver
+266,20.0,Male,Nairobi,2022-03-06,Bronze
+267,52.0,Female,Tamale,2023-11-08,Silver
+268,18.0,Female,New York,2022-05-26,Silver
+269,29.0,Female,Nairobi,2024-11-18,Silver
+270,35.0,Male,New York,2023-05-03,Bronze
+271,50.0,Male,Accra,2023-07-25,Silver
+272,18.0,Male,Nairobi,2025-10-02,Platinum
+273,47.0,Female,Accra,2024-09-21,Gold
+274,34.0,Male,Accra,2023-03-15,Bronze
+275,23.0,Female,New York,2025-01-09,Bronze
+276,39.0,Male,London,2022-09-28,Gold
+277,36.0,Male,Takoradi,2026-01-21,Silver
+278,27.0,Female,Nairobi,2025-03-15,Silver
+279,,,,2025-03-26,Gold
+280,30.0,Male,London,2024-08-26,Gold
+281,35.0,Male,Takoradi,2023-05-13,Silver
+282,41.0,Male,Nairobi,2026-05-26,Bronze
+283,51.0,Female,Tamale,2024-08-26,Bronze
+284,20.0,Female,Takoradi,2024-04-13,Silver
+285,57.0,Male,Remote/Other,2023-01-25,Bronze
+286,16.0,Male,Kumasi,2022-07-13,Bronze
+287,32.0,Male,Accra,2022-07-18,Bronze
+288,40.0,Female,Kumasi,2025-09-11,Bronze
+289,37.0,Other,London,2024-06-01,Silver
+290,27.0,Male,Accra,2023-12-27,Silver
+291,32.0,Female,Nairobi,2024-05-17,Silver
+292,29.0,Male,London,2024-04-21,Bronze
+293,28.0,Male,Remote/Other,2024-08-14,Gold
+294,43.0,Female,New York,2026-02-02,Bronze
+295,38.0,Female,Nairobi,2022-04-21,Gold
+296,26.0,Other,Takoradi,2025-10-11,Gold
+297,44.0,Female,New York,2025-08-31,Bronze
+298,37.0,Male,London,2025-08-16,Silver
+299,43.0,Female,Takoradi,2022-07-21,Platinum
+300,41.0,Male,Remote/Other,2022-05-05,Bronze
+301,25.0,Female,Kumasi,2024-04-04,Silver
+302,28.0,Male,Takoradi,2026-01-31,Silver
+303,42.0,Female,Kumasi,2023-11-26,Bronze
+304,41.0,Male,Accra,2022-08-12,Gold
+305,34.0,Male,Tamale,2023-05-25,Gold
+306,35.0,Female,Lagos,2023-01-28,Gold
+307,48.0,Male,Nairobi,2023-01-25,Bronze
+308,27.0,Female,Lagos,2025-01-03,Bronze
+309,40.0,Male,Accra,2024-07-07,Silver
+310,32.0,Male,Takoradi,2022-10-15,Bronze
+311,32.0,Male,Accra,2024-05-14,Silver
+312,46.0,Male,Lagos,2023-01-11,Silver
+313,43.0,Female,Lagos,2023-07-25,Silver
+314,43.0,Male,Nairobi,2024-08-05,Silver
+315,48.0,Other,New York,2023-05-27,Bronze
+316,34.0,Female,Accra,2022-06-04,Bronze
+317,42.0,Male,Tamale,2024-06-26,Bronze
+318,31.0,Female,Accra,2025-02-01,Silver
+319,38.0,Female,Remote/Other,2022-07-20,Silver
+320,33.0,Female,London,2022-04-14,Gold
+321,35.0,Male,London,2025-08-28,Gold
+322,41.0,Male,Lagos,2025-01-12,Platinum
+323,25.0,Female,London,2022-01-31,Bronze
+324,57.0,Female,Kumasi,2022-07-11,Bronze
+325,23.0,Female,Tamale,2026-03-24,Bronze
+326,21.0,Male,London,2023-04-30,Silver
+327,47.0,Female,Takoradi,2022-12-07,Bronze
+328,43.0,Female,Kumasi,2024-04-12,Gold
+329,41.0,Female,Kumasi,2024-09-21,Silver
+330,41.0,Male,Accra,2024-09-12,Gold
+331,34.0,Female,Lagos,2023-03-14,Platinum
+332,24.0,Male,Nairobi,2024-04-01,Bronze
+333,35.0,Male,Nairobi,2022-05-01,Silver
+334,27.0,Female,Remote/Other,2022-12-04,Silver
+335,45.0,Male,Tamale,2024-02-16,Bronze
+336,32.0,Male,Accra,2022-01-05,Bronze
+337,25.0,Male,Nairobi,2024-03-10,Silver
+338,30.0,Female,Lagos,2023-06-28,Bronze
+339,39.0,Female,Nairobi,2026-05-25,Silver
+340,28.0,Male,Takoradi,2026-05-27,Silver
+341,25.0,Female,Kumasi,2024-07-20,Bronze
+342,37.0,Female,Nairobi,2023-08-08,Silver
+343,37.0,Male,Accra,2024-05-16,Bronze
+344,28.0,Female,London,2025-11-27,Silver
+345,29.0,Female,London,2026-02-05,Bronze
+346,37.0,Female,London,2026-05-24,Gold
+347,18.0,Male,Accra,2025-02-12,Bronze
+348,19.0,Female,Tamale,2025-09-17,Bronze
+349,26.0,Female,London,2026-01-11,Bronze
+350,32.0,Male,Remote/Other,2024-09-23,Bronze
+351,37.0,Male,Lagos,2022-11-14,Bronze
+352,50.0,Male,Kumasi,2023-01-24,Silver
+353,43.0,Male,London,2023-08-31,Silver
+354,32.0,Female,Accra,2023-03-22,Bronze
+355,34.0,Male,London,2022-04-30,Bronze
+356,23.0,Male,Nairobi,2025-04-01,Silver
+357,34.0,Female,London,2026-02-15,Silver
+358,31.0,Male,Takoradi,2025-01-15,Bronze
+359,38.0,Other,Takoradi,2022-05-05,Gold
+360,25.0,Male,London,2026-03-12,Bronze
+361,40.0,Male,Kumasi,2023-10-05,Gold
+362,51.0,Male,Accra,2022-04-28,Bronze
+363,33.0,Male,Remote/Other,2022-04-13,Bronze
+364,38.0,Male,Remote/Other,2025-04-11,Platinum
+365,42.0,Female,London,2024-09-03,Bronze
+366,30.0,Other,London,2024-10-26,Gold
+367,36.0,Male,Takoradi,2024-12-23,Bronze
+368,34.0,Female,Kumasi,2022-11-19,Silver
+369,35.0,Female,London,2022-04-27,Gold
+370,25.0,Female,Remote/Other,2024-11-06,Bronze
+371,34.0,Male,Accra,2022-06-14,Gold
+372,39.0,Male,Tamale,2023-01-16,Silver
+373,50.0,Male,Nairobi,2022-05-21,Silver
+374,45.0,Female,London,2025-05-03,Silver
+375,58.0,Female,London,2022-05-20,Gold
+376,26.0,Male,Kumasi,2025-10-14,Bronze
+377,44.0,Male,Tamale,2023-04-27,Bronze
+378,36.0,Female,Lagos,2024-04-06,Gold
+379,58.0,Female,Accra,2022-09-03,Gold
+380,25.0,Other,Accra,2025-03-12,Bronze
+381,25.0,Female,Takoradi,2023-05-20,Silver
+382,27.0,Male,Takoradi,2025-03-31,Silver
+383,16.0,Female,New York,2025-05-02,Bronze
+384,28.0,Female,Remote/Other,2022-03-23,Bronze
+385,26.0,Male,Accra,2025-06-22,Silver
+386,36.0,Female,Kumasi,2022-06-17,Bronze
+387,38.0,Female,Kumasi,2024-05-08,Gold
+388,55.0,Male,Tamale,2025-09-08,Gold
+389,44.0,Female,Kumasi,2025-04-10,Bronze
+390,28.0,Female,London,2025-03-03,Bronze
+391,24.0,Other,Remote/Other,2024-12-06,Bronze
+392,39.0,Male,London,2023-10-10,Silver
+393,19.0,Male,Nairobi,2023-06-19,Silver
+394,54.0,Female,Accra,2023-02-23,Bronze
+395,47.0,Male,Remote/Other,2025-10-03,Silver
+396,29.0,Female,Lagos,2026-01-06,Bronze
+397,16.0,Female,Lagos,2023-10-06,Bronze
+398,49.0,Male,Nairobi,2023-05-04,Bronze
+399,33.0,Female,Remote/Other,2023-06-28,Bronze
+400,48.0,Female,New York,2024-03-21,Bronze
+401,16.0,Male,New York,2022-09-26,Bronze
+402,27.0,Female,New York,2025-10-07,Gold
+403,34.0,Female,Accra,2025-08-14,Gold
+404,35.0,Female,Accra,2023-09-07,Bronze
+405,29.0,Female,New York,2024-07-25,Bronze
+406,41.0,Male,Lagos,2023-10-10,Bronze
+407,22.0,Female,Remote/Other,2026-03-20,Bronze
+408,32.0,Female,Kumasi,2022-05-29,Silver
+409,35.0,Female,Remote/Other,2022-01-20,Bronze
+410,40.0,Female,New York,2024-07-27,Bronze
+411,42.0,Male,Remote/Other,2025-06-26,Bronze
+412,22.0,Female,Tamale,2025-02-27,Bronze
+413,17.0,Male,Accra,2022-07-24,Bronze
+414,48.0,Male,Accra,2022-05-31,Silver
+415,38.0,Male,Lagos,2025-01-06,Bronze
+416,26.0,Other,Kumasi,2023-03-13,Silver
+417,51.0,Female,New York,2024-11-02,Silver
+418,35.0,Female,Lagos,2023-06-28,Gold
+419,47.0,Female,Lagos,2022-09-29,Gold
+420,35.0,Female,Kumasi,2023-12-16,Silver
+421,57.0,Female,London,2022-05-21,Bronze
+422,53.0,Female,New York,2023-05-16,Silver
+423,31.0,Male,Accra,2024-01-27,Gold
+424,45.0,Male,Kumasi,2023-08-07,Bronze
+425,41.0,Female,Tamale,2022-11-20,Silver
+426,49.0,Female,Lagos,2024-06-16,Gold
+427,23.0,Male,Kumasi,2025-01-17,Silver
+428,42.0,Male,Accra,2025-12-11,Bronze
+429,46.0,Female,Remote/Other,2023-09-12,Bronze
+430,16.0,Male,Accra,2025-06-06,Bronze
+431,21.0,Female,Tamale,2025-09-01,Bronze
+432,16.0,Other,Kumasi,2024-12-19,Silver
+433,31.0,Male,Tamale,2022-01-17,Silver
+434,42.0,Male,New York,2025-09-29,Bronze
+435,51.0,Female,New York,2025-02-09,Gold
+436,35.0,Female,Remote/Other,2023-09-06,Bronze
+437,52.0,Female,Lagos,2025-09-20,Bronze
+438,19.0,Other,London,2022-08-01,Gold
+439,16.0,Male,Takoradi,2022-10-03,Gold
+440,33.0,Female,Tamale,2023-06-26,Silver
+441,38.0,Female,Remote/Other,2022-08-25,Gold
+442,34.0,Female,Accra,2022-08-08,Silver
+443,16.0,Male,Kumasi,2026-03-01,Gold
+444,33.0,Female,Lagos,2025-02-07,Bronze
+445,20.0,Female,Takoradi,2022-11-15,Silver
+446,41.0,Male,Kumasi,2023-07-12,Platinum
+447,38.0,Male,Accra,2023-08-01,Silver
+448,150.0,Female,Takoradi,2025-05-23,Bronze
+449,,,,2023-03-08,Silver
+450,22.0,Male,Accra,2026-01-09,Silver
+451,33.0,Male,Accra,2023-12-04,Bronze
+452,45.0,Female,New York,2023-02-21,Platinum
+453,23.0,Female,Takoradi,2025-11-08,Bronze
+454,40.0,Female,Accra,2025-07-22,Bronze
+455,28.0,Male,London,2023-06-25,Gold
+456,25.0,Female,Takoradi,2024-11-01,Silver
+457,33.0,Female,New York,2024-09-27,Bronze
+458,23.0,Female,Tamale,2023-05-30,Silver
+459,28.0,Female,Tamale,2022-04-15,Silver
+460,21.0,Male,Lagos,2022-07-09,Bronze
+461,56.0,Female,Nairobi,2025-07-23,Platinum
+462,34.0,Male,London,2024-05-17,Silver
+463,26.0,Female,Tamale,2023-07-21,Silver
+464,36.0,Male,New York,2022-04-01,Silver
+465,33.0,Male,Nairobi,2022-01-08,Silver
+466,32.0,Male,Accra,2023-11-15,Bronze
+467,41.0,Female,Accra,2026-04-29,Bronze
+468,42.0,Male,Remote/Other,2022-09-25,Silver
+469,28.0,Female,Nairobi,2025-07-28,Gold
+470,28.0,Male,New York,2023-06-21,Bronze
+471,31.0,Male,London,2022-11-27,Silver
+472,16.0,Female,Nairobi,2026-02-27,Gold
+473,17.0,Male,Tamale,2024-06-23,Bronze
+474,49.0,Male,London,2025-02-03,Bronze
+475,52.0,Female,Remote/Other,2025-12-16,Bronze
+476,31.0,Male,London,2024-05-25,Silver
+477,40.0,Male,Accra,2025-02-22,Bronze
+478,37.0,Male,Remote/Other,2022-01-20,Bronze
+479,68.0,Female,Tamale,2022-08-18,Silver
+480,46.0,Female,Takoradi,2022-06-04,Silver
+481,33.0,Female,Tamale,2025-11-16,Bronze
+482,23.0,Female,Tamale,2022-11-02,Bronze
+483,16.0,Male,Kumasi,2025-01-22,Gold
+484,36.0,Male,Accra,2022-03-15,Platinum
+485,,,,2024-01-27,Gold
+486,18.0,Male,New York,2025-04-07,Silver
+487,27.0,Male,Kumasi,2025-02-05,Bronze
+488,22.0,Male,Lagos,2022-10-31,Bronze
+489,53.0,Male,Tamale,2024-05-30,Bronze
+490,44.0,Other,New York,2022-09-19,Bronze
+491,34.0,Male,Kumasi,2022-03-27,Silver
+492,50.0,Female,Remote/Other,2023-09-24,Bronze
+493,,,,2024-01-17,Bronze
+494,25.0,Other,London,2022-03-23,Platinum
+495,51.0,Male,Accra,2024-01-03,Bronze
+496,40.0,Male,Kumasi,2023-03-07,Bronze
+497,23.0,Female,Tamale,2025-10-28,Bronze
+498,32.0,Female,Tamale,2023-05-27,Silver
+499,24.0,Male,Takoradi,2025-09-27,Silver
+500,19.0,Male,London,2022-07-30,Bronze
+501,44.0,Male,New York,2023-12-26,Silver
+502,55.0,Male,Kumasi,2026-05-17,Gold
+503,19.0,Male,Tamale,2025-02-20,Gold
+504,,,Takoradi,2024-04-12,Platinum
+505,27.0,Male,Kumasi,2025-06-25,Gold
+506,29.0,Male,Nairobi,2026-03-15,Silver
+507,27.0,Female,Tamale,2022-11-13,Bronze
+508,24.0,Other,Nairobi,2023-04-30,Bronze
+509,35.0,Female,Kumasi,2022-11-29,Bronze
+510,25.0,Male,Tamale,2022-12-29,Silver
+511,37.0,Male,Nairobi,2024-04-24,Gold
+512,33.0,Other,Lagos,2022-02-20,Silver
+513,31.0,Male,Takoradi,2023-01-03,Bronze
+514,24.0,Male,New York,2026-02-17,Silver
+515,28.0,Female,London,2023-11-12,Platinum
+516,42.0,Female,Takoradi,2026-05-22,Silver
+517,40.0,Female,Nairobi,2024-04-23,Gold
+518,23.0,Male,Tamale,2025-10-03,Gold
+519,35.0,Male,Lagos,2026-02-14,Platinum
+520,42.0,Other,Lagos,2023-05-24,Gold
+521,16.0,Male,London,2023-07-01,Silver
+522,40.0,Female,Lagos,2022-11-23,Bronze
+523,27.0,Female,Takoradi,2026-06-01,Bronze
+524,40.0,Female,Lagos,2025-12-07,Silver
+525,,Male,London,2022-08-10,Bronze
+526,16.0,Male,Lagos,2024-02-23,Platinum
+527,16.0,Female,Lagos,2022-03-21,Bronze
+528,35.0,Female,Remote/Other,2024-08-21,Gold
+529,37.0,Female,Takoradi,2023-04-01,Bronze
+530,24.0,Male,Nairobi,2023-02-13,Bronze
+531,41.0,Male,Accra,2024-07-31,Platinum
+532,16.0,Female,Lagos,2023-12-18,Bronze
+533,33.0,Female,New York,2023-09-18,Bronze
+534,21.0,Female,Lagos,2023-04-12,Bronze
+535,27.0,Male,Remote/Other,2023-04-02,Silver
+536,35.0,Female,Nairobi,2022-02-18,Bronze
+537,25.0,Female,New York,2025-09-13,Silver
+538,30.0,Female,New York,2023-01-31,Silver
+539,,,Takoradi,2024-03-27,Silver
+540,28.0,Male,London,2023-11-04,Silver
+541,43.0,Female,London,2023-07-25,Silver
+542,22.0,Male,Nairobi,2022-05-23,Bronze
+543,40.0,Male,London,2026-05-03,Gold
+544,50.0,Other,Kumasi,2023-07-26,Bronze
+545,16.0,Male,Remote/Other,2023-12-21,Silver
+546,25.0,Female,Accra,2025-08-06,Bronze
+547,40.0,Male,Accra,2024-11-09,Gold
+548,,,,2024-03-29,Bronze
+549,38.0,Other,Takoradi,2025-10-23,Bronze
+550,27.0,Male,Accra,2025-01-03,Silver
+551,35.0,Male,London,2023-11-10,Silver
+552,32.0,Male,Tamale,2022-02-26,Bronze
+553,47.0,Male,Kumasi,2022-08-25,Silver
+554,37.0,Female,Lagos,2023-06-19,Silver
+555,38.0,Female,Nairobi,2023-01-01,Platinum
+556,29.0,Male,Remote/Other,2025-04-04,Silver
+557,29.0,Male,Tamale,2023-06-28,Bronze
+558,,,,2022-03-20,Bronze
+559,38.0,Female,Lagos,2022-08-11,Gold
+560,29.0,Male,Takoradi,2025-05-06,Gold
+561,37.0,Female,Kumasi,2024-06-08,Bronze
+562,57.0,Female,Accra,2023-12-09,Bronze
+563,44.0,Female,Kumasi,2026-02-01,Silver
+564,30.0,Male,Nairobi,2026-05-30,Bronze
+565,47.0,Female,New York,2023-10-05,Bronze
+566,30.0,Male,Takoradi,2024-06-12,Bronze
+567,16.0,Male,Remote/Other,2025-05-26,Bronze
+568,23.0,Female,Remote/Other,2024-11-13,Bronze
+569,16.0,Female,Kumasi,2022-08-25,Silver
+570,30.0,Male,New York,2024-02-28,Bronze
+571,34.0,Male,Lagos,2025-03-26,Bronze
+572,52.0,Male,Tamale,2023-01-25,Bronze
+573,38.0,Male,Lagos,2023-06-06,Silver
+574,32.0,Male,Tamale,2022-04-01,Bronze
+575,43.0,Male,New York,2025-12-22,Silver
+576,16.0,Male,Tamale,2024-06-12,Silver
+577,37.0,Female,Nairobi,2022-01-04,Bronze
+578,42.0,Female,Kumasi,2024-11-30,Bronze
+579,18.0,Female,Lagos,2025-01-07,Bronze
+580,47.0,Male,Nairobi,2025-11-07,Silver
+581,38.0,Other,Lagos,2026-01-13,Gold
+582,,,,2026-02-28,Bronze
+583,41.0,Female,London,2026-02-18,Platinum
+584,59.0,Female,Tamale,2025-10-05,Bronze
+585,36.0,Female,New York,2023-02-08,Gold
+586,37.0,Female,London,2024-01-16,Silver
+587,29.0,Male,London,2024-06-02,Silver
+588,25.0,Female,Remote/Other,2022-05-24,Silver
+589,43.0,Female,Accra,2025-09-22,Silver
+590,25.0,Female,Nairobi,2023-11-08,Gold
+591,35.0,Female,Nairobi,2025-06-30,Gold
+592,29.0,Male,Nairobi,2023-10-05,Silver
+593,39.0,Male,Nairobi,2025-09-20,Bronze
+594,38.0,Female,London,2022-09-13,Bronze
+595,45.0,Female,Nairobi,2026-01-14,Gold
+596,28.0,Female,Accra,2023-09-08,Silver
+597,31.0,Male,Takoradi,2024-11-04,Silver
+598,23.0,Male,Kumasi,2023-09-26,Silver
+599,29.0,Female,Nairobi,2025-09-27,Gold
+600,38.0,Female,New York,2024-04-16,Silver
+601,42.0,Female,Takoradi,2023-10-31,Gold
+602,24.0,Male,New York,2024-04-04,Gold
+603,44.0,Female,New York,2025-11-28,Bronze
+604,49.0,Male,Lagos,2023-08-29,Bronze
+605,39.0,Female,New York,2025-02-09,Gold
+606,55.0,Male,Nairobi,2022-09-18,Bronze
+607,,,Lagos,2023-01-28,Gold
+608,20.0,Female,Remote/Other,2024-05-11,Bronze
+609,16.0,Female,London,2025-09-23,Bronze
+610,50.0,Male,New York,2024-02-16,Gold
+611,41.0,Female,Accra,2025-10-19,Silver
+612,33.0,Male,Kumasi,2026-03-13,Bronze
+613,37.0,Male,New York,2022-12-23,Gold
+614,150.0,Male,Remote/Other,2025-06-14,Silver
+615,61.0,Male,Tamale,2025-03-11,Silver
+616,35.0,Female,Remote/Other,2023-09-09,Bronze
+617,35.0,Male,Tamale,2024-04-11,Gold
+618,42.0,Female,Remote/Other,2025-01-27,Gold
+619,39.0,Female,London,2022-01-01,Bronze
+620,36.0,Male,Kumasi,2023-09-15,Gold
+621,25.0,Female,Remote/Other,2023-08-11,Gold
+622,39.0,Male,Tamale,2023-03-07,Silver
+623,55.0,Female,New York,2024-05-30,Silver
+624,49.0,Male,London,2026-05-29,Bronze
+625,52.0,Male,London,2025-04-02,Bronze
+626,28.0,Male,New York,2025-05-27,Silver
+627,23.0,Male,Accra,2025-09-02,Gold
+628,33.0,Male,Lagos,2023-10-22,Silver
+629,35.0,Female,Kumasi,2024-08-10,Silver
+630,46.0,Female,Kumasi,2024-06-23,Bronze
+631,16.0,Female,Accra,2024-06-24,Bronze
+632,51.0,Female,Lagos,2025-10-15,Bronze
+633,32.0,Male,Kumasi,2023-03-14,Bronze
+634,29.0,Male,Tamale,2024-11-12,Silver
+635,23.0,Male,Takoradi,2024-08-27,Bronze
+636,16.0,Male,Takoradi,2026-02-16,Gold
+637,43.0,Female,Kumasi,2022-12-14,Bronze
+638,35.0,Female,Nairobi,2025-09-11,Silver
+639,20.0,Male,Kumasi,2022-06-23,Silver
+640,20.0,Male,New York,2023-08-05,Bronze
+641,30.0,Female,New York,2024-11-21,Bronze
+642,52.0,Female,Lagos,2025-09-21,Bronze
+643,31.0,Male,London,2025-07-20,Gold
+644,,Female,Tamale,2025-06-22,Bronze
+645,31.0,Other,Accra,2023-11-18,Silver
+646,31.0,Male,Kumasi,2022-07-11,Platinum
+647,16.0,Male,Tamale,2026-03-19,Gold
+648,33.0,Female,Accra,2023-04-27,Bronze
+649,31.0,Female,New York,2025-10-09,Gold
+650,42.0,Female,Remote/Other,2023-09-28,Bronze
+651,54.0,Male,Tamale,2023-04-06,Silver
+652,46.0,Male,Takoradi,2023-02-12,Gold
+653,,,,2022-10-29,Silver
+654,22.0,Female,Lagos,2022-02-20,Bronze
+655,62.0,Male,Takoradi,2022-04-05,Bronze
+656,35.0,Female,London,2023-05-17,Bronze
+657,34.0,Female,Nairobi,2024-08-31,Silver
+658,34.0,Female,Accra,2025-06-05,Bronze
+659,36.0,Female,New York,2026-04-23,Platinum
+660,32.0,Female,Kumasi,2022-05-30,Platinum
+661,28.0,Male,Lagos,2024-07-21,Gold
+662,28.0,Female,Remote/Other,2024-04-28,Bronze
+663,34.0,Male,New York,2025-07-13,Silver
+664,28.0,Female,Kumasi,2025-03-24,Gold
+665,26.0,Male,Remote/Other,2023-02-03,Gold
+666,35.0,Female,Lagos,2026-01-11,Bronze
+667,31.0,Male,Nairobi,2025-11-27,Bronze
+668,51.0,Male,Takoradi,2024-02-26,Bronze
+669,16.0,Male,Takoradi,2024-10-09,Silver
+670,46.0,Male,New York,2024-03-29,Silver
+671,48.0,Female,Kumasi,2023-05-15,Gold
+672,16.0,Female,Kumasi,2022-10-30,Bronze
+673,30.0,Female,Lagos,2025-09-05,Bronze
+674,30.0,Male,Nairobi,2025-11-09,Bronze
+675,-5.0,Male,Kumasi,2022-01-12,Bronze
+676,25.0,Male,Lagos,2026-03-18,Bronze
+677,22.0,Male,London,2026-04-27,Silver
+678,53.0,Female,New York,2022-08-07,Silver
+679,44.0,Male,London,2026-05-14,Silver
+680,48.0,Male,New York,2024-05-20,Bronze
+681,42.0,Male,Remote/Other,2023-03-25,Bronze
+682,22.0,Male,Lagos,2022-12-27,Silver
+683,28.0,Female,Lagos,2025-11-26,Gold
+684,39.0,Female,Tamale,2024-11-26,Bronze
+685,21.0,Male,Remote/Other,2024-08-09,Gold
+686,42.0,Male,Lagos,2022-04-13,Bronze
+687,31.0,Male,Kumasi,2025-02-15,Gold
+688,30.0,Male,New York,2023-05-26,Gold
+689,42.0,Male,London,2022-09-06,Bronze
+690,39.0,Other,New York,2024-07-23,Silver
+691,30.0,Female,Takoradi,2022-10-01,Bronze
+692,47.0,Female,Tamale,2024-08-09,Gold
+693,22.0,Male,Lagos,2025-09-29,Bronze
+694,41.0,Male,Nairobi,2024-12-23,Silver
+695,41.0,Female,Accra,2025-02-18,Silver
+696,31.0,Female,Tamale,2025-05-04,Gold
+697,38.0,Female,Lagos,2023-10-12,Bronze
+698,20.0,Male,London,2026-03-27,Silver
+699,44.0,Female,Lagos,2024-06-25,Bronze
+700,32.0,Male,Accra,2025-06-08,Bronze
+701,28.0,Female,London,2026-01-13,Silver
+702,46.0,Female,New York,2024-10-30,Bronze
+703,26.0,Female,London,2024-05-23,Bronze
+704,19.0,Male,Tamale,2025-01-27,Gold
+705,17.0,Female,New York,2024-07-02,Bronze
+706,41.0,Male,Lagos,2022-11-22,Silver
+707,20.0,Male,Remote/Other,2026-03-04,Bronze
+708,53.0,Male,Lagos,2024-08-30,Bronze
+709,16.0,Female,Accra,2024-07-10,Bronze
+710,53.0,Male,Remote/Other,2023-06-15,Silver
+711,36.0,Male,Lagos,2026-03-20,Silver
+712,33.0,Female,Nairobi,2023-05-22,Bronze
+713,28.0,Male,Tamale,2025-07-29,Bronze
+714,38.0,Female,Nairobi,2023-07-22,Gold
+715,34.0,Male,New York,2026-04-18,Bronze
+716,46.0,Male,Takoradi,2026-05-12,Gold
+717,35.0,Female,Lagos,2024-12-03,Bronze
+718,36.0,Male,Kumasi,2024-09-19,Silver
+719,30.0,Female,Kumasi,2025-07-07,Bronze
+720,33.0,Female,London,2023-05-05,Gold
+721,37.0,Female,Nairobi,2023-07-17,Silver
+722,16.0,Female,Tamale,2024-06-19,Bronze
+723,19.0,Male,Lagos,2022-06-08,Bronze
+724,42.0,Male,Accra,2026-01-01,Silver
+725,36.0,Female,London,2023-08-09,Silver
+726,32.0,Female,New York,2023-04-26,Bronze
+727,34.0,Female,Remote/Other,2023-07-11,Bronze
+728,38.0,Female,New York,2023-11-19,Gold
+729,28.0,Female,Lagos,2023-10-17,Bronze
+730,25.0,Female,Takoradi,2025-01-11,Silver
+731,36.0,Male,Remote/Other,2022-06-15,Silver
+732,23.0,Female,Nairobi,2022-10-11,Gold
+733,38.0,Male,Lagos,2022-11-05,Gold
+734,16.0,Male,Takoradi,2023-04-19,Platinum
+735,45.0,Female,Nairobi,2024-02-24,Bronze
+736,39.0,Female,Takoradi,2025-11-22,Gold
+737,37.0,Male,Nairobi,2022-11-09,Bronze
+738,45.0,Male,Tamale,2025-12-17,Silver
+739,52.0,Male,Kumasi,2023-03-15,Silver
+740,45.0,Female,New York,2022-05-12,Bronze
+741,16.0,Female,Tamale,2024-04-29,Platinum
+742,20.0,Male,Remote/Other,2024-04-14,Bronze
+743,27.0,Male,London,2023-11-09,Silver
+744,34.0,Female,Kumasi,2025-01-16,Gold
+745,40.0,Male,Tamale,2024-08-12,Gold
+746,26.0,Female,Lagos,2024-05-01,Bronze
+747,36.0,Other,Takoradi,2022-05-08,Bronze
+748,26.0,Male,Remote/Other,2023-02-28,Gold
+749,27.0,Female,Lagos,2024-05-10,Bronze
+750,19.0,Male,Kumasi,2024-03-08,Silver
+751,24.0,Male,Takoradi,2026-04-26,Bronze
+752,19.0,Female,Remote/Other,2025-04-11,Silver
+753,23.0,Male,London,2025-11-25,Gold
+754,46.0,Other,Kumasi,2022-02-10,Silver
+755,24.0,Female,Remote/Other,2026-04-17,Silver
+756,63.0,Male,Tamale,2025-03-25,Bronze
+757,39.0,Male,Remote/Other,2024-02-19,Silver
+758,36.0,Male,Kumasi,2024-09-03,Bronze
+759,25.0,Male,Tamale,2022-01-13,Bronze
+760,42.0,Male,Lagos,2023-12-22,Bronze
+761,28.0,Male,Kumasi,2023-09-04,Silver
+762,35.0,Male,Accra,2026-03-24,Silver
+763,62.0,Female,London,2024-03-09,Bronze
+764,33.0,Female,Accra,2024-05-08,Bronze
+765,47.0,Female,New York,2025-01-07,Bronze
+766,26.0,Male,Takoradi,2026-03-11,Gold
+767,34.0,Male,Nairobi,2026-02-13,Silver
+768,53.0,Female,London,2025-01-23,Bronze
+769,27.0,Female,Accra,2025-05-20,Bronze
+770,54.0,Male,Nairobi,2023-03-28,Platinum
+771,42.0,Female,London,2024-09-26,Bronze
+772,28.0,Female,Nairobi,2023-03-26,Gold
+773,41.0,Female,Tamale,2023-07-13,Bronze
+774,45.0,Male,Accra,2024-06-11,Gold
+775,41.0,Female,Remote/Other,2024-09-21,Gold
+776,17.0,Female,Tamale,2022-03-01,Silver
+777,,,London,2024-03-07,Bronze
+778,31.0,Female,London,2023-11-20,Bronze
+779,33.0,Female,Kumasi,2025-10-01,Bronze
+780,41.0,Female,Accra,2025-10-22,Silver
+781,36.0,Male,New York,2024-04-08,Bronze
+782,19.0,Female,New York,2026-01-23,Bronze
+783,38.0,Female,London,2022-12-05,Silver
+784,41.0,Female,New York,2024-08-15,Silver
+785,40.0,Male,Takoradi,2022-09-19,Bronze
+786,46.0,Male,Kumasi,2025-06-28,Bronze
+787,43.0,Female,London,2024-12-29,Platinum
+788,39.0,Female,New York,2022-02-25,Silver
+789,33.0,Female,Accra,2024-03-17,Gold
+790,16.0,Female,Remote/Other,2025-04-27,Silver
+791,39.0,Female,Tamale,2025-03-01,Bronze
+792,36.0,Female,Tamale,2025-09-19,Bronze
+793,37.0,Female,Takoradi,2022-02-25,Bronze
+794,20.0,Female,Nairobi,2022-06-21,Gold
+795,22.0,Female,Accra,2025-08-09,Silver
+796,46.0,Male,Nairobi,2024-05-27,Bronze
+797,34.0,Female,Kumasi,2022-10-05,Platinum
+798,41.0,Female,Remote/Other,2024-08-03,Bronze
+799,34.0,Male,Kumasi,2023-01-08,Platinum
+800,34.0,Male,London,2022-04-13,Platinum
+801,44.0,Male,Accra,2023-06-17,Bronze
+802,28.0,Male,London,2024-02-16,Bronze
+803,35.0,Male,Lagos,2023-11-02,Silver
+804,29.0,Male,New York,2023-03-10,Silver
+805,29.0,Female,Tamale,2024-07-20,Silver
+806,31.0,Female,London,2023-11-01,Platinum
+807,36.0,Male,Nairobi,2023-11-23,Silver
+808,29.0,Male,Lagos,2026-04-08,Bronze
+809,48.0,Female,Tamale,2024-02-16,Bronze
+810,24.0,Male,London,2023-07-24,Silver
+811,32.0,Female,Lagos,2026-03-21,Bronze
+812,29.0,Female,Lagos,2024-05-13,Gold
+813,50.0,Female,Accra,2023-06-01,Bronze
+814,36.0,Male,Kumasi,2022-06-17,Bronze
+815,45.0,Female,Lagos,2024-08-21,Bronze
+816,18.0,Male,Takoradi,2022-02-09,Silver
+817,37.0,Female,Kumasi,2026-03-15,Bronze
+818,44.0,Female,Tamale,2025-01-09,Gold
+819,35.0,Male,Tamale,2022-04-17,Silver
+820,46.0,Male,Tamale,2023-12-18,Gold
+821,28.0,Male,Tamale,2023-04-05,Silver
+822,50.0,Female,Takoradi,2025-08-24,Bronze
+823,59.0,Male,London,2022-05-21,Gold
+824,30.0,Female,Remote/Other,2026-05-19,Bronze
+825,29.0,Male,Lagos,2025-08-27,Silver
+826,50.0,Female,Tamale,2022-03-24,Bronze
+827,51.0,Female,Kumasi,2026-03-25,Gold
+828,28.0,Female,Kumasi,2022-03-05,Gold
+829,29.0,Female,Lagos,2023-05-22,Silver
+830,31.0,Male,London,2023-02-13,Silver
+831,19.0,Male,Remote/Other,2022-02-11,Gold
+832,24.0,Female,London,2025-06-26,Bronze
+833,23.0,Male,Lagos,2022-11-09,Gold
+834,26.0,Male,Nairobi,2023-05-04,Bronze
+835,34.0,Male,Takoradi,2022-09-16,Platinum
+836,37.0,Male,Lagos,2024-08-27,Silver
+837,51.0,Male,New York,2025-10-03,Gold
+838,23.0,Female,Accra,2022-08-23,Silver
+839,45.0,Male,Accra,2025-03-01,Silver
+840,32.0,Female,London,2023-03-23,Silver
+841,,,,2024-08-10,Bronze
+842,41.0,Female,Lagos,2025-12-03,Silver
+843,22.0,Male,Accra,2023-06-09,Silver
+844,38.0,Female,Remote/Other,2026-04-20,Gold
+845,36.0,Female,Accra,2024-01-26,Silver
+846,39.0,Male,Lagos,2022-12-10,Bronze
+847,37.0,Female,Remote/Other,2025-05-25,Bronze
+848,61.0,Other,Tamale,2025-05-28,Silver
+849,27.0,Female,New York,2026-03-12,Bronze
+850,28.0,Female,Nairobi,2026-01-11,Bronze
+851,27.0,Male,Takoradi,2022-08-23,Gold
+852,28.0,Female,Tamale,2026-05-12,Silver
+853,27.0,Male,Kumasi,2022-12-02,Silver
+854,47.0,Male,Accra,2023-09-30,Bronze
+855,50.0,Other,New York,2022-08-10,Silver
+856,28.0,Male,Accra,2025-03-31,Bronze
+857,25.0,Female,Accra,2022-02-22,Silver
+858,39.0,Female,Tamale,2023-10-01,Bronze
+859,28.0,Female,Nairobi,2025-03-25,Gold
+860,41.0,Other,Remote/Other,2025-10-19,Silver
+861,36.0,Male,Accra,2024-02-08,Bronze
+862,17.0,Male,London,2024-03-23,Silver
+863,51.0,Male,Lagos,2026-01-04,Silver
+864,54.0,Male,New York,2023-02-11,Bronze
+865,27.0,Male,London,2022-06-05,Gold
+866,30.0,Male,Tamale,2025-04-27,Bronze
+867,37.0,Female,Tamale,2025-11-15,Gold
+868,38.0,Female,Nairobi,2025-07-08,Gold
+869,41.0,Male,Nairobi,2023-05-13,Bronze
+870,56.0,Female,Remote/Other,2022-07-28,Gold
+871,32.0,Male,Lagos,2025-11-28,Bronze
+872,,,,2026-05-02,Bronze
+873,19.0,Female,Lagos,2023-09-10,Platinum
+874,26.0,Female,Kumasi,2025-11-02,Silver
+875,34.0,Female,Nairobi,2025-05-14,Silver
+876,54.0,Male,Remote/Other,2022-09-05,Bronze
+877,28.0,Female,Takoradi,2025-03-05,Bronze
+878,36.0,Female,Accra,2026-05-22,Platinum
+879,34.0,Female,Accra,2022-03-26,Bronze
+880,47.0,Female,Takoradi,2023-12-13,Bronze
+881,62.0,Female,Lagos,2024-12-27,Silver
+882,28.0,Female,Takoradi,2024-05-27,Silver
+883,29.0,Female,Remote/Other,2025-09-16,Silver
+884,45.0,Other,New York,2024-01-29,Bronze
+885,42.0,Female,Takoradi,2022-05-22,Bronze
+886,54.0,Male,Remote/Other,2024-11-02,Bronze
+887,40.0,Female,Nairobi,2025-08-19,Gold
+888,30.0,Male,London,2023-11-30,Bronze
+889,40.0,Male,Tamale,2022-01-26,Gold
+890,46.0,Female,Tamale,2024-05-10,Gold
+891,43.0,Female,Kumasi,2024-09-30,Gold
+892,,,,2022-08-05,Gold
+893,46.0,Male,New York,2024-06-06,Bronze
+894,47.0,Female,London,2024-01-12,Bronze
+895,49.0,Male,London,2025-07-25,Silver
+896,41.0,Other,Nairobi,2024-07-30,Bronze
+897,32.0,Other,Takoradi,2025-12-19,Silver
+898,36.0,Female,Lagos,2022-11-10,Silver
+899,47.0,Female,Accra,2024-06-10,Gold
+900,25.0,Female,London,2022-12-27,Bronze
+901,38.0,Female,Remote/Other,2026-02-11,Gold
+902,30.0,Male,Accra,2024-12-04,Bronze
+903,34.0,Male,Kumasi,2025-08-25,Silver
+904,48.0,Female,Takoradi,2023-07-08,Bronze
+905,36.0,Female,Takoradi,2025-06-15,Gold
+906,35.0,Male,New York,2025-01-07,Bronze
+907,19.0,Female,London,2026-05-06,Platinum
+908,42.0,Male,Nairobi,2024-09-17,Gold
+909,41.0,Female,Tamale,2024-08-10,Gold
+910,58.0,Female,Remote/Other,2024-06-11,Bronze
+911,31.0,Female,Accra,2026-02-06,Gold
+912,36.0,Female,Kumasi,2025-04-28,Gold
+913,37.0,Male,Tamale,2023-07-04,Bronze
+914,51.0,Male,Takoradi,2023-10-23,Bronze
+915,33.0,Female,Accra,2023-05-18,Bronze
+916,37.0,Female,Lagos,2022-06-27,Bronze
+917,41.0,Male,London,2023-07-26,Silver
+918,36.0,Female,Kumasi,2024-07-12,Platinum
+919,29.0,Male,Lagos,2023-05-15,Bronze
+920,36.0,Female,Nairobi,2026-03-17,Silver
+921,46.0,Female,London,2024-08-09,Platinum
+922,23.0,Male,Accra,2025-03-13,Bronze
+923,35.0,Male,London,2025-06-03,Gold
+924,26.0,Female,Tamale,2025-09-30,Silver
+925,47.0,Female,New York,2024-02-16,Silver
+926,17.0,Female,Tamale,2023-11-20,Bronze
+927,28.0,Female,Nairobi,2022-02-28,Silver
+928,38.0,Female,Remote/Other,2024-10-09,Bronze
+929,51.0,Other,Lagos,2023-10-28,Gold
+930,33.0,Female,Tamale,2023-01-08,Bronze
+931,28.0,Female,New York,2024-09-25,Gold
+932,55.0,Male,Remote/Other,2023-03-11,Bronze
+933,18.0,Male,Tamale,2023-12-28,Bronze
+934,16.0,Female,Takoradi,2023-06-14,Silver
+935,39.0,Male,New York,2023-11-29,Bronze
+936,28.0,Female,Lagos,2023-07-27,Gold
+937,23.0,Female,Kumasi,2025-05-05,Platinum
+938,42.0,Female,Remote/Other,2025-12-07,Gold
+939,37.0,Male,Takoradi,2023-07-20,Bronze
+940,28.0,Male,Kumasi,2025-02-12,Silver
+941,20.0,Male,Accra,2022-01-21,Silver
+942,44.0,Male,New York,2024-11-24,Gold
+943,41.0,Male,Takoradi,2023-01-27,Bronze
+944,33.0,Female,London,2022-06-25,Silver
+945,54.0,Female,Accra,2023-05-10,Silver
+946,22.0,Female,Accra,2026-01-14,Bronze
+947,17.0,Female,Remote/Other,2024-04-12,Bronze
+948,26.0,Male,New York,2024-09-27,Bronze
+949,33.0,Female,Takoradi,2025-02-11,Gold
+950,37.0,Female,Nairobi,2026-04-02,Gold
+951,31.0,Male,Takoradi,2023-05-08,Silver
+952,38.0,Female,Tamale,2025-11-15,Bronze
+953,20.0,Male,Accra,2024-09-02,Bronze
+954,50.0,Female,Lagos,2025-08-15,Platinum
+955,33.0,Other,Accra,2025-12-28,Platinum
+956,46.0,Male,Accra,2024-10-02,Gold
+957,38.0,Female,London,2024-07-06,Gold
+958,39.0,Female,Nairobi,2022-02-05,Bronze
+959,40.0,Other,Kumasi,2022-07-10,Gold
+960,39.0,Male,Kumasi,2023-08-26,Bronze
+961,41.0,Female,London,2023-03-30,Bronze
+962,49.0,Male,Accra,2024-04-08,Silver
+963,36.0,Male,Kumasi,2025-11-17,Bronze
+964,42.0,Male,New York,2023-05-14,Bronze
+965,33.0,Other,Nairobi,2023-09-20,Bronze
+966,50.0,Female,Kumasi,2025-09-21,Bronze
+967,27.0,Female,London,2025-04-06,Gold
+968,54.0,Female,Tamale,2024-01-26,Bronze
+969,34.0,Male,Kumasi,2024-08-27,Bronze
+970,18.0,Male,Nairobi,2025-02-07,Bronze
+971,35.0,Male,Remote/Other,2024-12-23,Bronze
+972,27.0,Male,Remote/Other,2023-12-06,Bronze
+973,43.0,Male,New York,2024-05-21,Silver
+974,27.0,Male,Takoradi,2026-03-08,Bronze
+975,29.0,Male,Takoradi,2025-02-01,Gold
+976,16.0,Male,Kumasi,2023-11-09,Platinum
+977,29.0,Male,Lagos,2023-12-22,Silver
+978,16.0,Male,Tamale,2025-12-10,Bronze
+979,,Other,London,2024-07-18,Bronze
+980,42.0,Female,Tamale,2023-07-09,Gold
+981,43.0,Other,Remote/Other,2023-09-20,Silver
+982,39.0,Male,Kumasi,2023-05-30,Gold
+983,23.0,Male,Nairobi,2023-04-18,Gold
+984,33.0,Female,London,2022-09-05,Gold
+985,34.0,Male,Tamale,2026-01-17,Platinum
+986,21.0,Male,Nairobi,2023-01-30,Silver
+987,51.0,Male,London,2023-10-09,Bronze
+988,44.0,Male,Tamale,2022-09-02,Platinum
+989,32.0,Male,New York,2026-03-02,Silver
+990,34.0,Male,Remote/Other,2025-01-02,Bronze
+991,36.0,Female,Accra,2026-04-10,Silver
+992,,Male,London,2025-11-14,Silver
+993,31.0,Male,Remote/Other,2023-01-15,Gold
+994,26.0,Female,Lagos,2023-01-28,Silver
+995,23.0,Male,Kumasi,2023-03-20,Bronze
+996,31.0,Male,Nairobi,2026-02-21,Platinum
+997,54.0,Female,London,2024-09-18,Gold
+998,41.0,Male,Kumasi,2023-07-21,Silver
+999,28.0,Male,Kumasi,2026-01-23,Bronze
+1000,40.0,Female,Accra,2025-04-22,Bronze
+1001,49.0,Male,Tamale,2026-04-06,Silver
+1002,44.0,Female,London,2024-12-10,Bronze
+1003,35.0,Female,Remote/Other,2025-05-07,Bronze
+1004,27.0,Male,Takoradi,2023-08-03,Silver
+1005,42.0,Female,London,2022-07-25,Silver
+1006,38.0,Female,London,2023-02-02,Bronze
+1007,,Male,London,2023-08-30,Bronze
+1008,41.0,Female,Kumasi,2023-04-11,Bronze
+1009,46.0,Male,Nairobi,2024-01-10,Gold
+1010,28.0,Female,Kumasi,2023-01-03,Bronze
+1011,48.0,Male,Nairobi,2023-09-12,Bronze
+1012,36.0,Male,Takoradi,2022-01-29,Silver
+1013,57.0,Male,Kumasi,2025-12-21,Platinum
+1014,26.0,Female,Nairobi,2024-12-29,Silver
+1015,53.0,Male,Kumasi,2022-09-17,Bronze
+1016,36.0,Male,Lagos,2023-07-16,Bronze
+1017,27.0,Male,Kumasi,2022-04-04,Gold
+1018,29.0,Female,Takoradi,2022-04-22,Bronze
+1019,30.0,Female,Takoradi,2025-02-07,Silver
+1020,39.0,Female,Nairobi,2023-08-22,Bronze
+1021,40.0,Female,Nairobi,2025-11-29,Bronze
+1022,28.0,Female,Takoradi,2022-09-16,Gold
+1023,34.0,Male,Takoradi,2025-07-30,Silver
+1024,58.0,Female,Accra,2026-03-22,Silver
+1025,53.0,Female,London,2024-10-02,Bronze
+1026,39.0,Other,New York,2022-07-30,Bronze
+1027,34.0,Female,Kumasi,2022-01-26,Silver
+1028,35.0,Male,Tamale,2025-03-21,Silver
+1029,41.0,Male,London,2023-08-06,Bronze
+1030,23.0,Female,New York,2024-08-19,Bronze
+1031,31.0,Female,Accra,2024-09-07,Bronze
+1032,16.0,Female,Tamale,2024-06-21,Platinum
+1033,38.0,Female,Nairobi,2023-11-29,Gold
+1034,41.0,Female,Takoradi,2023-01-13,Gold
+1035,29.0,Male,Lagos,2022-04-16,Bronze
+1036,51.0,Female,Remote/Other,2023-06-02,Platinum
+1037,21.0,Male,Takoradi,2024-09-05,Bronze
+1038,18.0,Male,Lagos,2022-08-22,Silver
+1039,36.0,Male,New York,2022-05-14,Gold
+1040,46.0,Female,Nairobi,2024-03-31,Bronze
+1041,,Male,Tamale,2024-10-04,Bronze
+1042,29.0,Male,New York,2022-06-01,Bronze
+1043,46.0,Other,Takoradi,2025-03-27,Bronze
+1044,34.0,Male,Takoradi,2025-07-13,Silver
+1045,32.0,Female,Tamale,2025-11-06,Silver
+1046,44.0,Female,Remote/Other,2022-04-20,Gold
+1047,41.0,Female,Lagos,2022-11-07,Silver
+1048,17.0,Female,New York,2022-11-02,Silver
+1049,50.0,Male,Nairobi,2025-02-26,Bronze
+1050,49.0,Female,Takoradi,2023-09-15,Bronze
+1051,27.0,Male,New York,2022-06-24,Platinum
+1052,38.0,Female,Remote/Other,2023-05-24,Bronze
+1053,39.0,Male,New York,2022-08-31,Silver
+1054,37.0,Female,Tamale,2025-02-16,Bronze
+1055,28.0,Male,Nairobi,2026-04-15,Silver
+1056,27.0,Male,Accra,2024-05-02,Silver
+1057,34.0,Male,Tamale,2025-05-26,Bronze
+1058,47.0,Male,New York,2025-05-05,Bronze
+1059,40.0,Female,Accra,2025-06-20,Silver
+1060,30.0,Male,Takoradi,2023-04-08,Bronze
+1061,42.0,Female,Accra,2026-05-08,Bronze
+1062,16.0,Other,Remote/Other,2024-12-06,Silver
+1063,47.0,Female,Kumasi,2024-02-19,Bronze
+1064,16.0,Male,Remote/Other,2024-07-11,Gold
+1065,30.0,Male,Tamale,2024-06-25,Silver
+1066,22.0,Female,Kumasi,2023-09-01,Bronze
+1067,20.0,Male,Tamale,2025-04-20,Silver
+1068,47.0,Male,Nairobi,2024-05-28,Silver
+1069,29.0,Female,London,2023-09-18,Bronze
+1070,38.0,Female,Takoradi,2025-03-10,Bronze
+1071,33.0,Female,Takoradi,2025-06-25,Bronze
+1072,39.0,Male,New York,2022-05-04,Bronze
+1073,35.0,Female,Lagos,2025-06-02,Bronze
+1074,20.0,Male,Tamale,2026-02-24,Bronze
+1075,45.0,Male,London,2022-07-23,Bronze
+1076,29.0,Female,London,2026-04-12,Silver
+1077,17.0,Male,Remote/Other,2023-03-02,Silver
+1078,29.0,Male,Remote/Other,2025-07-05,Silver
+1079,51.0,Male,Lagos,2023-03-09,Gold
+1080,43.0,Female,New York,2023-06-26,Gold
+1081,30.0,Female,Accra,2025-09-14,Silver
+1082,30.0,Female,Remote/Other,2022-06-16,Silver
+1083,30.0,Female,New York,2022-11-18,Bronze
+1084,57.0,Male,Nairobi,2023-05-07,Gold
+1085,38.0,Male,Takoradi,2022-12-22,Bronze
+1086,39.0,Male,Takoradi,2025-02-04,Bronze
+1087,45.0,Male,New York,2022-06-03,Silver
+1088,37.0,Female,Lagos,2022-11-17,Bronze
+1089,31.0,Female,London,2022-01-06,Bronze
+1090,32.0,Male,Lagos,2024-04-16,Silver
+1091,33.0,Male,New York,2024-07-11,Silver
+1092,34.0,Male,Tamale,2025-11-12,Silver
+1093,42.0,Male,Kumasi,2025-05-01,Gold
+1094,35.0,Female,Takoradi,2024-08-20,Bronze
+1095,42.0,Male,New York,2023-08-20,Bronze
+1096,33.0,Male,London,2022-03-08,Silver
+1097,35.0,Female,Kumasi,2023-04-20,Bronze
+1098,16.0,Male,Nairobi,2023-08-14,Silver
+1099,44.0,Female,Remote/Other,2025-12-18,Bronze
+1100,38.0,Male,Tamale,2023-08-03,Silver
+1101,45.0,Female,Remote/Other,2025-12-10,Silver
+1102,16.0,Other,Kumasi,2024-07-18,Silver
+1103,57.0,Female,Kumasi,2022-05-26,Silver
+1104,32.0,Male,Remote/Other,2025-11-08,Silver
+1105,46.0,Female,London,2023-04-24,Bronze
+1106,23.0,Male,London,2023-06-26,Bronze
+1107,41.0,Male,Accra,2025-07-04,Bronze
+1108,22.0,Male,Nairobi,2025-04-22,Bronze
+1109,27.0,Male,London,2025-09-16,Bronze
+1110,55.0,Female,Nairobi,2023-02-10,Silver
+1111,32.0,Female,Nairobi,2024-05-20,Bronze
+1112,36.0,Female,Kumasi,2022-08-24,Silver
+1113,44.0,Female,Nairobi,2025-01-20,Gold
+1114,39.0,Female,Tamale,2023-04-06,Bronze
+1115,36.0,Male,Remote/Other,2025-08-19,Bronze
+1116,38.0,Male,Accra,2022-11-02,Bronze
+1117,,,,2023-06-29,Silver
+1118,33.0,Male,Lagos,2022-10-19,Bronze
+1119,36.0,Female,Accra,2022-05-27,Bronze
+1120,46.0,Male,Tamale,2022-05-03,Silver
+1121,46.0,Male,Accra,2022-12-06,Bronze
+1122,47.0,Male,Nairobi,2023-09-22,Silver
+1123,41.0,Male,Kumasi,2025-05-03,Silver
+1124,21.0,Male,Lagos,2026-03-14,Silver
+1125,52.0,Female,London,2025-03-11,Bronze
+1126,21.0,Male,Kumasi,2023-08-15,Gold
+1127,37.0,Female,Nairobi,2024-06-18,Silver
+1128,26.0,Male,Nairobi,2022-09-12,Bronze
+1129,33.0,Male,Lagos,2024-08-17,Bronze
+1130,38.0,Male,Lagos,2025-11-11,Bronze
+1131,38.0,Female,Takoradi,2023-09-15,Gold
+1132,39.0,Male,Kumasi,2025-12-04,Gold
+1133,52.0,Female,London,2024-04-04,Silver
+1134,39.0,Male,Accra,2023-07-12,Gold
+1135,31.0,Female,Nairobi,2024-10-21,Bronze
+1136,45.0,Male,Nairobi,2025-01-10,Bronze
+1137,47.0,Female,Takoradi,2024-10-08,Gold
+1138,20.0,Female,Kumasi,2024-06-15,Gold
+1139,41.0,Female,Kumasi,2022-06-14,Silver
+1140,42.0,Male,Remote/Other,2025-05-09,Gold
+1141,31.0,Male,Lagos,2022-03-23,Platinum
+1142,49.0,Male,London,2024-06-03,Gold
+1143,32.0,Female,Lagos,2026-02-13,Gold
+1144,,,,2023-10-23,Gold
+1145,32.0,Female,Tamale,2025-05-21,Bronze
+1146,34.0,Male,New York,2023-05-28,Gold
+1147,22.0,Male,London,2022-02-22,Bronze
+1148,18.0,Male,Lagos,2022-07-07,Gold
+1149,,,,2023-04-14,Silver
+1150,25.0,Female,Lagos,2025-10-12,Silver
+1151,23.0,Female,London,2025-03-24,Silver
+1152,16.0,Male,Kumasi,2025-04-17,Bronze
+1153,27.0,Female,Lagos,2022-02-12,Bronze
+1154,19.0,Female,Takoradi,2026-04-16,Platinum
+1155,52.0,Male,Remote/Other,2025-10-08,Platinum
+1156,45.0,Female,Nairobi,2023-07-06,Bronze
+1157,26.0,Female,Takoradi,2025-03-26,Platinum
+1158,59.0,Female,London,2022-03-24,Gold
+1159,45.0,Female,Tamale,2026-04-12,Silver
+1160,30.0,Male,Takoradi,2026-03-29,Bronze
+1161,16.0,Male,New York,2022-12-25,Gold
+1162,59.0,Other,Tamale,2024-08-21,Silver
+1163,19.0,Male,Accra,2024-11-28,Gold
+1164,16.0,Female,Nairobi,2025-08-27,Gold
+1165,45.0,Female,Accra,2024-06-24,Gold
+1166,61.0,Female,Lagos,2023-07-24,Silver
+1167,49.0,Other,London,2023-01-07,Bronze
+1168,40.0,Male,Nairobi,2025-04-13,Bronze
+1169,41.0,Male,Kumasi,2024-06-11,Bronze
+1170,43.0,Male,Tamale,2025-07-24,Bronze
+1171,42.0,Male,Kumasi,2024-10-04,Silver
+1172,37.0,Male,Accra,2022-07-06,Silver
+1173,35.0,Male,Takoradi,2024-08-20,Gold
+1174,33.0,Female,Takoradi,2023-12-14,Bronze
+1175,26.0,Female,London,2024-04-16,Silver
+1176,31.0,Male,Accra,2023-11-14,Bronze
+1177,16.0,Male,Remote/Other,2023-10-20,Bronze
+1178,33.0,Female,Nairobi,2025-10-04,Bronze
+1179,23.0,Male,Tamale,2022-08-03,Silver
+1180,22.0,Male,Takoradi,2022-11-26,Bronze
+1181,36.0,Male,Takoradi,2023-11-07,Silver
+1182,49.0,Female,Kumasi,2024-04-23,Bronze
+1183,44.0,Male,Kumasi,2025-11-21,Gold
+1184,17.0,Other,Lagos,2024-10-11,Gold
+1185,23.0,Male,Remote/Other,2023-08-14,Platinum
+1186,44.0,Female,Kumasi,2025-09-18,Gold
+1187,23.0,Male,Kumasi,2024-03-31,Platinum
+1188,32.0,Female,Nairobi,2026-04-07,Gold
+1189,40.0,Female,Kumasi,2025-01-31,Silver
+1190,23.0,Female,Tamale,2022-03-17,Bronze
+1191,35.0,Female,Nairobi,2024-07-20,Bronze
+1192,19.0,Female,Lagos,2022-06-30,Bronze
+1193,27.0,Female,Accra,2023-10-07,Silver
+1194,38.0,Female,Nairobi,2023-06-01,Silver
+1195,16.0,Female,Accra,2023-10-25,Gold
+1196,39.0,Male,Takoradi,2022-08-26,Platinum
+1197,34.0,Male,Lagos,2026-05-02,Bronze
+1198,40.0,Male,Lagos,2024-04-07,Silver
+1199,36.0,Female,Nairobi,2024-11-19,Platinum
+1200,49.0,Male,New York,2022-01-03,Bronze
+1201,35.0,Male,Lagos,2025-09-08,Gold
+1202,29.0,Female,Accra,2025-01-16,Bronze
+1203,35.0,Female,Lagos,2024-08-04,Silver
+1204,40.0,Female,Takoradi,2024-04-26,Bronze
+1205,35.0,Male,Tamale,2022-04-22,Gold
+1206,34.0,Female,New York,2023-01-20,Silver
+1207,26.0,Male,London,2024-11-27,Bronze
+1208,27.0,Male,Lagos,2024-01-11,Bronze
+1209,19.0,Male,Kumasi,2025-06-29,Silver
+1210,53.0,Male,Nairobi,2026-03-30,Platinum
+1211,0.0,Male,Nairobi,2024-10-17,Gold
+1212,26.0,Female,Nairobi,2025-07-04,Silver
+1213,26.0,Male,Remote/Other,2024-06-24,Bronze
+1214,44.0,Female,New York,2026-04-06,Silver
+1215,31.0,Female,New York,2022-04-16,Silver
+1216,48.0,Male,Accra,2023-02-21,Gold
+1217,27.0,Female,Lagos,2023-07-01,Bronze
+1218,37.0,Male,London,2025-01-29,Silver
+1219,25.0,Female,Nairobi,2022-09-26,Silver
+1220,58.0,Male,Lagos,2023-08-13,Platinum
+1221,21.0,Male,New York,2024-06-16,Platinum
+1222,37.0,Male,Takoradi,2025-12-01,Gold
+1223,41.0,Female,Nairobi,2024-09-19,Silver
+1224,39.0,Female,Lagos,2022-09-06,Bronze
+1225,32.0,Male,New York,2022-03-01,Gold
+1226,33.0,Female,Tamale,2025-07-14,Bronze
+1227,34.0,Female,New York,2025-05-31,Bronze
+1228,32.0,Female,Kumasi,2023-05-06,Bronze
+1229,45.0,Female,Remote/Other,2025-12-24,Gold
+1230,58.0,Female,Remote/Other,2022-11-21,Bronze
+1231,28.0,Female,Nairobi,2023-09-29,Silver
+1232,19.0,Female,Tamale,2025-02-02,Silver
+1233,33.0,Male,Tamale,2022-01-29,Bronze
+1234,62.0,Male,Nairobi,2025-02-05,Bronze
+1235,25.0,Male,Lagos,2024-04-15,Gold
+1236,52.0,Female,Nairobi,2022-07-10,Gold
+1237,52.0,Female,London,2023-04-06,Bronze
+1238,28.0,Male,London,2022-08-21,Gold
+1239,40.0,Female,Remote/Other,2024-08-03,Gold
+1240,52.0,Male,New York,2022-08-29,Bronze
+1241,30.0,Male,Nairobi,2025-08-19,Silver
+1242,32.0,Other,Nairobi,2022-11-12,Platinum
+1243,28.0,Male,Lagos,2024-10-17,Silver
+1244,23.0,Male,Accra,2026-01-07,Bronze
+1245,27.0,Female,Remote/Other,2023-08-21,Platinum
+1246,21.0,Female,Remote/Other,2024-11-08,Silver
+1247,34.0,Male,Remote/Other,2025-12-15,Bronze
+1248,,Female,New York,2023-07-14,Silver
+1249,37.0,Female,Takoradi,2024-04-30,Silver
+1250,17.0,Male,Accra,2024-09-15,Gold
+1251,38.0,Male,New York,2024-08-25,Silver
+1252,43.0,Female,London,2023-05-15,Bronze
+1253,16.0,Male,Lagos,2024-07-24,Silver
+1254,38.0,Female,London,2025-02-02,Silver
+1255,48.0,Female,Tamale,2022-10-24,Bronze
+1256,21.0,Other,Remote/Other,2024-02-25,Silver
+1257,52.0,Male,Kumasi,2023-01-26,Gold
+1258,39.0,Other,Remote/Other,2025-05-12,Bronze
+1259,26.0,Male,Remote/Other,2024-11-06,Silver
+1260,33.0,Male,Lagos,2026-03-09,Bronze
+1261,40.0,Male,Accra,2022-10-07,Bronze
+1262,35.0,Male,London,2022-05-23,Bronze
+1263,40.0,Female,Tamale,2023-07-20,Bronze
+1264,24.0,Male,Remote/Other,2026-05-02,Gold
+1265,36.0,Male,Nairobi,2024-04-29,Bronze
+1266,18.0,Female,Takoradi,2023-11-28,Silver
+1267,,,,2024-11-05,Bronze
+1268,24.0,Female,Nairobi,2023-07-02,Platinum
+1269,26.0,Male,Lagos,2022-01-06,Silver
+1270,48.0,Female,Kumasi,2023-08-03,Silver
+1271,46.0,Female,Kumasi,2026-01-26,Bronze
+1272,41.0,Female,London,2023-09-04,Bronze
+1273,22.0,Male,Kumasi,2025-04-17,Bronze
+1274,31.0,Male,Nairobi,2025-04-02,Platinum
+1275,47.0,Female,Lagos,2025-09-13,Silver
+1276,36.0,Male,Tamale,2024-09-29,Silver
+1277,60.0,Male,London,2022-11-01,Silver
+1278,38.0,Male,New York,2024-07-03,Bronze
+1279,36.0,Male,Tamale,2025-01-08,Silver
+1280,31.0,Female,Accra,2024-09-18,Silver
+1281,35.0,Female,Accra,2023-12-08,Silver
+1282,32.0,Male,Accra,2023-11-12,Silver
+1283,-5.0,Male,Accra,2025-02-04,Bronze
+1284,45.0,Female,Lagos,2026-04-12,Bronze
+1285,25.0,Female,Tamale,2025-01-17,Gold
+1286,19.0,Male,Remote/Other,2024-02-12,Silver
+1287,16.0,Male,Takoradi,2024-07-21,Bronze
+1288,40.0,Male,London,2023-10-22,Platinum
+1289,22.0,Female,New York,2023-01-22,Bronze
+1290,16.0,Male,Nairobi,2025-11-29,Gold
+1291,38.0,Female,Accra,2023-05-05,Platinum
+1292,61.0,Female,New York,2025-03-17,Gold
+1293,34.0,Female,Takoradi,2024-02-24,Gold
+1294,43.0,Male,New York,2023-04-24,Bronze
+1295,35.0,Female,Tamale,2026-05-08,Bronze
+1296,33.0,Male,New York,2024-04-21,Silver
+1297,44.0,Male,Accra,2022-03-31,Bronze
+1298,31.0,Female,Takoradi,2023-10-14,Bronze
+1299,37.0,Other,Nairobi,2026-03-06,Gold
+1300,38.0,Female,Remote/Other,2024-08-26,Bronze
+1301,27.0,Female,Kumasi,2025-12-15,Gold
+1302,45.0,Male,Accra,2024-02-20,Gold
+1303,32.0,Male,Takoradi,2024-03-01,Gold
+1304,26.0,Male,Tamale,2025-09-21,Gold
+1305,40.0,Female,Lagos,2025-08-28,Gold
+1306,24.0,Female,Takoradi,2022-11-08,Gold
+1307,,,,2024-10-11,Silver
+1308,34.0,Male,Kumasi,2022-03-17,Bronze
+1309,46.0,Male,London,2022-09-16,Gold
+1310,39.0,Female,Remote/Other,2024-10-25,Gold
+1311,34.0,Male,Kumasi,2025-04-23,Silver
+1312,43.0,Female,London,2023-11-11,Bronze
+1313,49.0,Female,London,2022-07-25,Silver
+1314,40.0,Female,London,2024-06-20,Bronze
+1315,34.0,Male,Takoradi,2022-07-24,Gold
+1316,999.0,Male,London,2024-12-13,Platinum
+1317,22.0,Male,Accra,2024-07-24,Bronze
+1318,,,,2022-02-01,Silver
+1319,27.0,Male,Lagos,2026-01-19,Bronze
+1320,32.0,Female,Kumasi,2022-10-23,Silver
+1321,35.0,Female,Remote/Other,2024-04-19,Bronze
+1322,40.0,Male,London,2025-09-02,Silver
+1323,33.0,Male,Tamale,2022-11-13,Bronze
+1324,39.0,Male,Tamale,2022-06-03,Bronze
+1325,,Male,Kumasi,2024-08-19,Bronze
+1326,16.0,Female,Lagos,2026-05-20,Bronze
+1327,24.0,Male,Tamale,2023-06-27,Silver
+1328,32.0,Male,Accra,2023-11-25,Bronze
+1329,21.0,Male,New York,2025-06-30,Silver
+1330,41.0,Female,Takoradi,2025-11-19,Gold
+1331,51.0,Female,Nairobi,2024-03-25,Gold
+1332,47.0,Male,Tamale,2025-08-23,Gold
+1333,32.0,Female,Remote/Other,2022-06-14,Gold
+1334,50.0,Female,London,2023-11-04,Bronze
+1335,36.0,Other,Remote/Other,2025-10-13,Bronze
+1336,30.0,Male,Takoradi,2024-12-28,Silver
+1337,27.0,Female,Accra,2024-02-18,Gold
+1338,31.0,Female,Lagos,2023-10-11,Platinum
+1339,30.0,Female,Takoradi,2025-07-07,Bronze
+1340,36.0,Female,Nairobi,2026-01-11,Bronze
+1341,36.0,Female,New York,2026-04-05,Bronze
+1342,34.0,Male,Tamale,2024-09-26,Gold
+1343,39.0,Female,Lagos,2025-01-13,Silver
+1344,47.0,Female,Lagos,2022-03-15,Bronze
+1345,44.0,Female,Tamale,2025-06-18,Silver
+1346,18.0,Male,Tamale,2022-05-21,Silver
+1347,16.0,Female,Tamale,2023-04-26,Gold
+1348,44.0,Female,Tamale,2025-07-16,Bronze
+1349,19.0,Male,Tamale,2025-11-02,Gold
+1350,32.0,Female,Lagos,2023-08-12,Silver
+1351,21.0,Female,Kumasi,2023-04-11,Gold
+1352,16.0,Female,Kumasi,2026-03-10,Gold
+1353,40.0,Male,Remote/Other,2022-07-05,Bronze
+1354,42.0,Male,Kumasi,2024-06-07,Bronze
+1355,28.0,Female,Nairobi,2022-07-21,Silver
+1356,16.0,Male,Kumasi,2026-04-07,Bronze
+1357,28.0,Female,Lagos,2025-07-21,Gold
+1358,38.0,Female,Tamale,2025-12-12,Silver
+1359,18.0,Female,London,2022-07-25,Gold
+1360,36.0,Male,London,2024-06-27,Bronze
+1361,34.0,Female,Nairobi,2022-12-07,Bronze
+1362,40.0,Male,Lagos,2025-11-22,Silver
+1363,35.0,Male,Accra,2023-09-06,Bronze
+1364,23.0,Male,Takoradi,2022-03-01,Silver
+1365,47.0,Male,Remote/Other,2022-04-05,Gold
+1366,32.0,Other,Accra,2023-10-27,Bronze
+1367,,Other,Lagos,2022-04-25,Gold
+1368,24.0,Male,Kumasi,2023-08-24,Bronze
+1369,29.0,Female,Tamale,2024-01-05,Bronze
+1370,24.0,Male,Accra,2024-02-07,Platinum
+1371,32.0,Female,Takoradi,2024-06-01,Platinum
+1372,53.0,Female,London,2022-10-26,Silver
+1373,19.0,Female,Takoradi,2023-05-16,Platinum
+1374,16.0,Male,Tamale,2024-12-23,Silver
+1375,50.0,Female,Kumasi,2024-04-23,Bronze
+1376,32.0,Male,Takoradi,2025-03-05,Bronze
+1377,27.0,Other,Remote/Other,2025-10-28,Gold
+1378,45.0,Male,Takoradi,2023-01-04,Bronze
+1379,27.0,Female,Lagos,2022-12-15,Silver
+1380,54.0,Female,Kumasi,2022-12-25,Silver
+1381,41.0,Female,Tamale,2022-06-11,Silver
+1382,29.0,Male,London,2025-06-02,Silver
+1383,58.0,Female,London,2024-02-23,Bronze
+1384,27.0,Male,Takoradi,2025-06-23,Bronze
+1385,42.0,Female,Lagos,2025-10-31,Silver
+1386,37.0,Male,Accra,2023-05-09,Silver
+1387,48.0,Male,Accra,2024-10-16,Silver
+1388,51.0,Female,Lagos,2025-04-09,Silver
+1389,34.0,Male,Remote/Other,2022-10-21,Bronze
+1390,26.0,Male,Accra,2023-04-21,Gold
+1391,39.0,Male,Accra,2024-08-02,Silver
+1392,27.0,Male,Tamale,2025-07-30,Bronze
+1393,56.0,Female,Tamale,2023-06-05,Silver
+1394,36.0,Female,Kumasi,2024-07-30,Gold
+1395,30.0,Male,Remote/Other,2023-06-07,Gold
+1396,36.0,Male,Remote/Other,2025-09-27,Bronze
+1397,19.0,Male,Kumasi,2022-01-20,Silver
+1398,23.0,Male,Remote/Other,2024-08-10,Bronze
+1399,47.0,Female,Nairobi,2023-08-13,Bronze
+1400,27.0,Female,New York,2025-10-19,Silver
+1401,22.0,Male,Tamale,2025-01-24,Silver
+1402,40.0,Male,Kumasi,2022-11-20,Gold
+1403,47.0,Male,Kumasi,2022-06-01,Bronze
+1404,42.0,Female,Remote/Other,2024-06-23,Bronze
+1405,45.0,Other,Accra,2023-12-09,Silver
+1406,26.0,Male,London,2025-04-18,Bronze
+1407,18.0,Male,Takoradi,2023-09-05,Bronze
+1408,51.0,Female,Takoradi,2025-08-01,Bronze
+1409,30.0,Female,Kumasi,2024-05-18,Bronze
+1410,31.0,Male,Nairobi,2025-11-14,Bronze
+1411,49.0,Male,Kumasi,2023-05-28,Silver
+1412,40.0,Male,Tamale,2024-07-24,Bronze
+1413,39.0,Female,Remote/Other,2023-09-11,Bronze
+1414,58.0,Male,Remote/Other,2023-02-12,Silver
+1415,27.0,Male,Nairobi,2024-02-27,Bronze
+1416,44.0,Female,Tamale,2024-09-16,Silver
+1417,35.0,Male,London,2022-08-07,Bronze
+1418,37.0,Female,Accra,2023-05-01,Bronze
+1419,51.0,Male,Tamale,2024-02-21,Bronze
+1420,40.0,Male,Lagos,2025-03-17,Bronze
+1421,40.0,Female,New York,2024-01-06,Silver
+1422,46.0,Male,Kumasi,2025-03-23,Gold
+1423,30.0,Other,Lagos,2023-08-29,Bronze
+1424,25.0,Female,Nairobi,2025-12-03,Bronze
+1425,23.0,Male,Lagos,2023-08-28,Silver
+1426,16.0,Female,Remote/Other,2022-02-14,Silver
+1427,57.0,Male,Accra,2025-09-10,Gold
+1428,22.0,Female,Takoradi,2024-03-21,Bronze
+1429,32.0,Male,Kumasi,2023-07-17,Platinum
+1430,31.0,Female,Takoradi,2022-01-17,Bronze
+1431,37.0,Male,Remote/Other,2025-03-05,Bronze
+1432,43.0,Male,Remote/Other,2025-11-05,Gold
+1433,43.0,Female,Kumasi,2026-05-13,Silver
+1434,28.0,Female,Takoradi,2026-03-06,Silver
+1435,32.0,Male,Tamale,2022-04-11,Silver
+1436,37.0,Male,Remote/Other,2025-05-26,Silver
+1437,31.0,Female,Takoradi,2026-03-07,Bronze
+1438,,,,2024-10-14,Silver
+1439,39.0,Male,Takoradi,2023-08-10,Bronze
+1440,42.0,Male,London,2026-05-08,Gold
+1441,41.0,Male,London,2023-04-17,Platinum
+1442,47.0,Female,Remote/Other,2025-05-28,Bronze
+1443,36.0,Male,Kumasi,2023-12-23,Bronze
+1444,20.0,Male,Nairobi,2023-03-25,Bronze
+1445,38.0,Female,Remote/Other,2025-07-27,Bronze
+1446,27.0,Male,Kumasi,2023-01-25,Gold
+1447,28.0,Female,Kumasi,2025-06-25,Bronze
+1448,40.0,Male,Lagos,2023-05-29,Bronze
+1449,48.0,Male,New York,2025-10-20,Gold
+1450,34.0,Male,Remote/Other,2026-03-28,Gold
+1451,37.0,Female,Kumasi,2026-01-16,Silver
+1452,53.0,Male,Lagos,2026-04-21,Silver
+1453,37.0,Female,London,2025-09-12,Silver
+1454,63.0,Female,Nairobi,2025-10-26,Platinum
+1455,40.0,Female,Nairobi,2022-10-08,Silver
+1456,16.0,Male,London,2025-07-10,Silver
+1457,42.0,Male,Takoradi,2022-07-18,Bronze
+1458,38.0,Male,Takoradi,2025-07-09,Bronze
+1459,48.0,Male,Remote/Other,2025-08-16,Silver
+1460,41.0,Male,New York,2022-03-22,Platinum
+1461,32.0,Female,Lagos,2023-09-25,Gold
+1462,21.0,Male,Nairobi,2024-06-21,Platinum
+1463,32.0,Male,Accra,2022-03-10,Silver
+1464,25.0,Male,Accra,2025-04-01,Gold
+1465,28.0,Female,Tamale,2024-01-18,Gold
+1466,40.0,Male,Kumasi,2026-02-08,Silver
+1467,52.0,Female,London,2022-09-27,Bronze
+1468,38.0,Male,Kumasi,2022-07-04,Silver
+1469,21.0,Female,Kumasi,2023-08-28,Gold
+1470,39.0,Female,Lagos,2023-11-01,Bronze
+1471,47.0,Male,Tamale,2026-03-11,Gold
+1472,27.0,Male,New York,2024-04-30,Bronze
+1473,33.0,Male,Tamale,2022-12-26,Silver
+1474,34.0,Male,Nairobi,2023-02-16,Silver
+1475,25.0,Female,Lagos,2022-09-28,Silver
+1476,41.0,Female,Kumasi,2026-05-30,Bronze
+1477,33.0,Female,New York,2025-01-09,Platinum
+1478,39.0,Female,Kumasi,2024-01-20,Silver
+1479,24.0,Male,Remote/Other,2024-12-23,Bronze
+1480,29.0,Male,Remote/Other,2024-10-24,Silver
+1481,42.0,Female,Takoradi,2023-07-13,Bronze
+1482,30.0,Male,Tamale,2022-12-03,Bronze
+1483,53.0,Female,New York,2023-06-11,Bronze
+1484,30.0,Male,Remote/Other,2024-09-13,Gold
+1485,36.0,Male,Takoradi,2023-08-28,Silver
+1486,44.0,Other,Lagos,2026-03-09,Silver
+1487,18.0,Male,New York,2023-11-25,Bronze
+1488,16.0,Other,Takoradi,2022-08-24,Bronze
+1489,17.0,Other,London,2024-08-17,Platinum
+1490,48.0,Female,New York,2022-06-04,Silver
+1491,28.0,Female,Takoradi,2022-10-16,Platinum
+1492,62.0,Female,Kumasi,2026-03-25,Bronze
+1493,28.0,Female,London,2023-04-08,Bronze
+1494,36.0,Male,Remote/Other,2025-10-17,Gold
+1495,51.0,Male,Accra,2026-01-23,Silver
+1496,56.0,Female,Takoradi,2025-10-13,Bronze
+1497,57.0,Male,Lagos,2024-03-24,Bronze
+1498,47.0,Male,Takoradi,2025-02-15,Gold
+1499,45.0,Male,Accra,2024-01-20,Silver
+1500,41.0,Female,London,2022-07-04,Silver
+1501,43.0,Female,London,2024-03-19,Bronze
+1502,28.0,Male,New York,2022-01-29,Bronze
+1503,25.0,Female,Lagos,2023-06-26,Platinum
+1504,34.0,Female,Lagos,2025-01-03,Bronze
+1505,32.0,Female,Lagos,2022-09-11,Silver
+1506,29.0,Female,Accra,2024-07-20,Gold
+1507,42.0,Female,Lagos,2024-01-25,Bronze
+1508,45.0,Male,Nairobi,2025-10-09,Bronze
+1509,35.0,Female,Accra,2026-03-14,Silver
+1510,50.0,Male,London,2025-10-08,Silver
+1511,21.0,Female,Accra,2023-06-21,Silver
+1512,32.0,Other,Kumasi,2025-04-12,Bronze
+1513,26.0,Male,Kumasi,2024-02-20,Silver
+1514,16.0,Male,Lagos,2025-07-31,Silver
+1515,33.0,Female,London,2024-01-31,Silver
+1516,33.0,Male,Accra,2022-08-10,Bronze
+1517,51.0,Female,Accra,2025-10-14,Silver
+1518,41.0,Male,Accra,2023-04-24,Platinum
+1519,23.0,Male,Nairobi,2024-08-23,Silver
+1520,54.0,Other,Kumasi,2022-02-21,Silver
+1521,47.0,Female,Accra,2025-06-22,Silver
+1522,40.0,Female,Nairobi,2025-02-23,Gold
+1523,32.0,Male,Kumasi,2023-11-03,Gold
+1524,23.0,Female,Nairobi,2025-06-03,Bronze
+1525,30.0,Female,New York,2023-03-30,Bronze
+1526,46.0,Female,Kumasi,2025-08-19,Bronze
+1527,55.0,Female,Remote/Other,2022-05-10,Bronze
+1528,51.0,Female,New York,2025-07-25,Bronze
+1529,29.0,Male,Accra,2024-08-08,Gold
+1530,22.0,Male,London,2025-12-06,Bronze
+1531,36.0,Female,Nairobi,2023-09-11,Silver
+1532,16.0,Male,Nairobi,2025-08-22,Silver
+1533,38.0,Female,Nairobi,2024-04-16,Bronze
+1534,32.0,Male,Nairobi,2022-08-27,Gold
+1535,29.0,Female,London,2022-10-14,Gold
+1536,16.0,Female,Takoradi,2022-04-03,Silver
+1537,40.0,Male,Nairobi,2022-03-18,Bronze
+1538,,,,2023-09-16,Bronze
+1539,21.0,Male,London,2024-10-05,Silver
+1540,16.0,Female,London,2022-08-26,Bronze
+1541,34.0,Female,New York,2022-07-19,Silver
+1542,53.0,Male,Kumasi,2023-04-26,Gold
+1543,52.0,Female,Remote/Other,2025-01-05,Bronze
+1544,29.0,Male,Lagos,2022-10-05,Gold
+1545,27.0,Female,Remote/Other,2024-03-06,Bronze
+1546,,Female,Lagos,2024-07-18,Gold
+1547,23.0,Male,London,2024-01-30,Bronze
+1548,37.0,Male,Remote/Other,2025-10-05,Silver
+1549,42.0,Male,Tamale,2026-03-02,Bronze
+1550,,Male,Kumasi,2025-11-27,Gold
+1551,,,,2025-01-11,Silver
+1552,32.0,Male,Kumasi,2024-05-08,Bronze
+1553,24.0,Female,Takoradi,2025-04-17,Silver
+1554,25.0,Male,Kumasi,2026-03-01,Bronze
+1555,32.0,Female,Takoradi,2026-01-28,Silver
+1556,38.0,Male,Nairobi,2022-11-13,Gold
+1557,,Male,Takoradi,2024-04-29,Bronze
+1558,25.0,Female,New York,2025-09-03,Bronze
+1559,50.0,Other,Nairobi,2022-07-22,Bronze
+1560,31.0,Male,London,2024-09-29,Silver
+1561,34.0,Female,Accra,2025-06-14,Bronze
+1562,26.0,Female,Takoradi,2024-04-15,Bronze
+1563,16.0,Female,Takoradi,2023-07-27,Bronze
+1564,44.0,Female,Kumasi,2022-03-09,Bronze
+1565,42.0,Male,London,2025-11-14,Platinum
+1566,31.0,Male,Remote/Other,2024-01-29,Bronze
+1567,35.0,Female,Tamale,2023-03-21,Silver
+1568,40.0,Male,Lagos,2024-06-27,Gold
+1569,17.0,Female,Takoradi,2024-06-29,Silver
+1570,28.0,Male,Remote/Other,2023-04-29,Bronze
+1571,43.0,Male,Tamale,2024-01-13,Silver
+1572,20.0,Female,Lagos,2022-07-23,Gold
+1573,37.0,Male,Accra,2025-11-05,Bronze
+1574,19.0,Female,Kumasi,2024-01-23,Bronze
+1575,39.0,Female,Remote/Other,2025-01-20,Bronze
+1576,34.0,Female,Kumasi,2025-08-13,Bronze
+1577,16.0,Female,Lagos,2024-01-05,Bronze
+1578,47.0,Female,New York,2022-05-05,Silver
+1579,26.0,Female,Takoradi,2024-03-26,Bronze
+1580,25.0,Female,Nairobi,2023-07-20,Silver
+1581,36.0,Male,Tamale,2023-01-24,Silver
+1582,47.0,Male,London,2022-09-08,Silver
+1583,23.0,Male,Takoradi,2024-07-20,Silver
+1584,35.0,Male,Nairobi,2022-07-07,Bronze
+1585,39.0,Female,Remote/Other,2025-09-19,Platinum
+1586,42.0,Female,Accra,2023-03-11,Silver
+1587,36.0,Female,Takoradi,2025-08-07,Silver
+1588,30.0,Male,Kumasi,2025-08-02,Gold
+1589,25.0,Female,New York,2025-05-07,Bronze
+1590,35.0,Male,London,2022-02-13,Bronze
+1591,22.0,Female,Kumasi,2022-04-14,Silver
+1592,16.0,Female,Nairobi,2026-05-31,Silver
+1593,39.0,Male,Takoradi,2023-11-15,Gold
+1594,44.0,Male,New York,2023-05-14,Platinum
+1595,16.0,Male,Takoradi,2022-09-15,Bronze
+1596,23.0,Female,Remote/Other,2026-05-31,Bronze
+1597,41.0,Female,Accra,2025-03-02,Bronze
+1598,57.0,Female,Lagos,2023-02-25,Bronze
+1599,34.0,Male,Takoradi,2022-05-21,Gold
+1600,26.0,Male,Nairobi,2026-04-17,Gold
+1601,32.0,Female,Kumasi,2025-02-09,Silver
+1602,49.0,Female,Remote/Other,2023-03-01,Bronze
+1603,,,,2025-04-15,Bronze
+1604,25.0,Male,London,2023-03-19,Bronze
+1605,29.0,Female,Lagos,2023-04-23,Gold
+1606,24.0,Male,Remote/Other,2023-11-04,Bronze
+1607,35.0,Male,Accra,2026-05-05,Gold
+1608,52.0,Male,Lagos,2022-10-30,Silver
+1609,38.0,Female,Nairobi,2025-05-05,Silver
+1610,31.0,Female,London,2022-01-06,Bronze
+1611,31.0,Other,Tamale,2023-07-22,Silver
+1612,17.0,Female,Accra,2022-10-24,Silver
+1613,44.0,Female,New York,2022-09-24,Gold
+1614,33.0,Male,Tamale,2025-01-11,Bronze
+1615,32.0,Female,Takoradi,2023-05-29,Silver
+1616,69.0,Male,London,2022-12-24,Silver
+1617,37.0,Female,Kumasi,2022-08-14,Bronze
+1618,26.0,Male,New York,2025-09-15,Bronze
+1619,29.0,Male,Nairobi,2022-02-22,Platinum
+1620,47.0,Male,London,2022-09-27,Bronze
+1621,35.0,Male,Lagos,2022-01-31,Bronze
+1622,18.0,Male,Remote/Other,2024-01-04,Bronze
+1623,,,,2023-05-03,Silver
+1624,27.0,Other,Lagos,2025-04-20,Bronze
+1625,55.0,Male,Takoradi,2023-10-26,Silver
+1626,46.0,Female,Accra,2022-02-02,Bronze
+1627,29.0,Female,Kumasi,2022-12-23,Bronze
+1628,48.0,Other,New York,2023-06-28,Silver
+1629,35.0,Female,Accra,2022-04-18,Bronze
+1630,43.0,Female,London,2022-09-17,Platinum
+1631,39.0,Male,Lagos,2026-02-28,Bronze
+1632,25.0,Male,Takoradi,2024-05-12,Bronze
+1633,27.0,Male,London,2024-12-13,Bronze
+1634,45.0,Female,Remote/Other,2022-08-21,Bronze
+1635,30.0,Female,Kumasi,2026-03-08,Platinum
+1636,30.0,Male,New York,2022-05-11,Gold
+1637,0.0,Male,Remote/Other,2024-09-02,Bronze
+1638,39.0,Female,Takoradi,2024-07-07,Silver
+1639,57.0,Male,Kumasi,2026-05-13,Silver
+1640,22.0,Female,London,2024-01-12,Bronze
+1641,34.0,Female,Lagos,2024-11-17,Bronze
+1642,50.0,Female,Lagos,2025-04-30,Gold
+1643,33.0,Female,Lagos,2022-08-12,Platinum
+1644,39.0,Female,Tamale,2024-07-14,Platinum
+1645,22.0,Female,Lagos,2024-10-28,Gold
+1646,39.0,Female,Tamale,2023-03-30,Silver
+1647,32.0,Female,Nairobi,2025-06-13,Bronze
+1648,45.0,Male,Tamale,2022-03-30,Bronze
+1649,47.0,Male,Kumasi,2026-01-29,Bronze
+1650,62.0,Male,Remote/Other,2026-05-24,Silver
+1651,40.0,Male,Kumasi,2025-09-11,Gold
+1652,38.0,Female,Remote/Other,2024-12-03,Gold
+1653,36.0,Female,Nairobi,2023-09-10,Gold
+1654,30.0,Male,Remote/Other,2024-07-27,Gold
+1655,38.0,Male,Remote/Other,2025-08-10,Platinum
+1656,31.0,Other,Takoradi,2022-03-05,Bronze
+1657,36.0,Male,Accra,2022-05-05,Gold
+1658,48.0,Female,Accra,2024-09-07,Silver
+1659,23.0,Female,Takoradi,2024-04-02,Bronze
+1660,47.0,Female,Lagos,2024-05-23,Platinum
+1661,48.0,Male,Takoradi,2025-11-06,Gold
+1662,33.0,Male,Remote/Other,2022-08-10,Bronze
+1663,16.0,Male,Remote/Other,2024-10-01,Bronze
+1664,27.0,Female,Takoradi,2025-12-29,Silver
+1665,48.0,Female,Takoradi,2024-06-27,Silver
+1666,34.0,Male,Lagos,2022-05-31,Platinum
+1667,23.0,Female,Kumasi,2022-06-15,Bronze
+1668,28.0,Female,Nairobi,2023-10-22,Bronze
+1669,43.0,Male,London,2025-05-30,Bronze
+1670,40.0,Female,Remote/Other,2022-10-31,Bronze
+1671,31.0,Female,Nairobi,2022-05-15,Bronze
+1672,30.0,Male,Takoradi,2022-09-16,Gold
+1673,30.0,Male,Lagos,2023-07-18,Bronze
+1674,24.0,Female,Tamale,2025-07-02,Bronze
+1675,52.0,Female,Lagos,2025-07-20,Bronze
+1676,30.0,Female,New York,2025-04-13,Bronze
+1677,47.0,Female,New York,2025-01-28,Gold
+1678,51.0,Female,Nairobi,2025-12-29,Silver
+1679,45.0,Male,Accra,2023-10-28,Gold
+1680,29.0,Female,New York,2024-02-20,Bronze
+1681,38.0,Male,New York,2025-05-08,Bronze
+1682,34.0,Male,Kumasi,2024-12-22,Silver
+1683,24.0,Female,Tamale,2023-08-27,Bronze
+1684,38.0,Female,Kumasi,2024-07-18,Gold
+1685,21.0,Male,Tamale,2024-11-01,Bronze
+1686,47.0,Female,London,2025-05-24,Silver
+1687,29.0,Male,Remote/Other,2024-05-31,Bronze
+1688,36.0,Male,New York,2022-07-23,Silver
+1689,37.0,Male,Remote/Other,2025-12-08,Gold
+1690,,,,2022-08-23,Silver
+1691,40.0,Female,Kumasi,2025-09-02,Silver
+1692,29.0,Male,London,2025-08-26,Platinum
+1693,44.0,Female,Kumasi,2026-04-24,Silver
+1694,19.0,Male,Kumasi,2025-02-03,Bronze
+1695,35.0,Female,Tamale,2026-01-16,Bronze
+1696,55.0,Male,Accra,2023-03-17,Silver
+1697,23.0,Male,Lagos,2024-05-30,Silver
+1698,27.0,Female,Nairobi,2024-07-13,Bronze
+1699,40.0,Male,Remote/Other,2023-04-13,Bronze
+1700,999.0,Male,New York,2024-04-27,Platinum
+1701,38.0,Female,Kumasi,2023-11-26,Bronze
+1702,39.0,Other,Accra,2024-07-17,Bronze
+1703,41.0,Male,Kumasi,2024-03-27,Bronze
+1704,46.0,Male,London,2024-05-01,Gold
+1705,39.0,Male,Tamale,2026-02-03,Bronze
+1706,,,,2022-07-14,Silver
+1707,41.0,Male,London,2023-10-03,Bronze
+1708,55.0,Female,Takoradi,2024-05-24,Silver
+1709,33.0,Other,Kumasi,2023-10-03,Gold
+1710,23.0,Male,London,2025-09-24,Bronze
+1711,46.0,Male,Lagos,2023-06-07,Silver
+1712,33.0,Male,Accra,2024-02-06,Bronze
+1713,16.0,Male,Accra,2022-11-09,Bronze
+1714,43.0,Female,Remote/Other,2025-11-07,Gold
+1715,28.0,Male,Lagos,2024-08-29,Bronze
+1716,33.0,Male,Accra,2022-05-18,Silver
+1717,38.0,Female,London,2022-07-06,Bronze
+1718,36.0,Male,Remote/Other,2022-06-24,Bronze
+1719,42.0,Female,Accra,2022-07-10,Bronze
+1720,29.0,Male,Tamale,2024-06-03,Silver
+1721,40.0,Female,Takoradi,2022-07-17,Silver
+1722,31.0,Female,Lagos,2026-03-05,Silver
+1723,42.0,Female,London,2026-02-22,Bronze
+1724,,Other,New York,2024-02-03,Bronze
+1725,24.0,Male,Kumasi,2022-09-24,Gold
+1726,46.0,Female,London,2025-02-13,Gold
+1727,28.0,Female,Accra,2022-05-03,Bronze
+1728,43.0,Female,London,2025-04-16,Silver
+1729,38.0,Male,New York,2025-02-24,Bronze
+1730,54.0,Male,Kumasi,2025-02-24,Gold
+1731,32.0,Male,Remote/Other,2023-11-07,Gold
+1732,30.0,Male,Accra,2025-10-04,Gold
+1733,34.0,Male,Nairobi,2022-09-08,Gold
+1734,31.0,Female,Accra,2024-04-21,Bronze
+1735,43.0,Male,Takoradi,2023-12-26,Gold
+1736,16.0,Male,Nairobi,2025-09-24,Silver
+1737,22.0,Female,Takoradi,2026-03-17,Bronze
+1738,22.0,Female,New York,2024-05-16,Silver
+1739,44.0,Female,Lagos,2026-01-16,Platinum
+1740,53.0,Female,Kumasi,2022-04-16,Gold
+1741,33.0,Male,Tamale,2023-08-13,Bronze
+1742,32.0,Female,Remote/Other,2025-05-14,Silver
+1743,,,Tamale,2023-10-02,Gold
+1744,47.0,Male,New York,2023-12-22,Bronze
+1745,24.0,Female,Lagos,2022-08-01,Silver
+1746,37.0,Female,Accra,2025-03-29,Silver
+1747,45.0,Male,London,2024-11-05,Bronze
+1748,40.0,Male,Takoradi,2023-03-12,Bronze
+1749,,,New York,2022-11-13,Silver
+1750,,,,2025-09-06,Gold
+1751,16.0,Male,Accra,2024-09-14,Silver
+1752,41.0,Female,Lagos,2023-04-05,Gold
+1753,27.0,Male,Kumasi,2022-08-10,Bronze
+1754,16.0,Female,Tamale,2023-12-19,Bronze
+1755,40.0,Female,Accra,2025-02-13,Silver
+1756,49.0,Female,Remote/Other,2024-01-23,Bronze
+1757,32.0,Female,Nairobi,2022-08-24,Gold
+1758,44.0,Male,New York,2026-04-11,Bronze
+1759,52.0,Female,Tamale,2023-07-25,Bronze
+1760,48.0,Female,Remote/Other,2025-03-21,Bronze
+1761,52.0,Female,Kumasi,2023-04-09,Platinum
+1762,42.0,Female,Remote/Other,2024-05-28,Bronze
+1763,,,Lagos,2025-02-22,Bronze
+1764,16.0,Female,Nairobi,2026-04-21,Bronze
+1765,,Male,Takoradi,2025-06-27,Gold
+1766,25.0,Female,Tamale,2025-06-10,Bronze
+1767,58.0,Other,Nairobi,2025-10-14,Bronze
+1768,32.0,Male,London,2025-08-09,Bronze
+1769,35.0,Female,Accra,2025-02-14,Silver
+1770,40.0,Male,London,2022-02-23,Bronze
+1771,34.0,Male,Accra,2025-06-01,Bronze
+1772,53.0,Female,Lagos,2025-09-09,Bronze
+1773,,Female,Nairobi,2025-11-21,Silver
+1774,36.0,Female,Kumasi,2023-07-02,Silver
+1775,26.0,Female,Remote/Other,2022-03-01,Silver
+1776,19.0,Female,Nairobi,2023-01-05,Platinum
+1777,27.0,Female,London,2023-07-14,Platinum
+1778,,Other,New York,2025-12-10,Bronze
+1779,29.0,Male,Accra,2026-04-11,Gold
+1780,26.0,Other,New York,2023-09-25,Silver
+1781,19.0,Male,Tamale,2023-11-27,Gold
+1782,33.0,Female,New York,2023-12-20,Bronze
+1783,17.0,Male,Nairobi,2022-01-13,Silver
+1784,42.0,Male,Remote/Other,2023-01-07,Bronze
+1785,35.0,Male,Tamale,2022-10-21,Gold
+1786,18.0,Female,Kumasi,2025-03-05,Bronze
+1787,31.0,Male,Kumasi,2025-09-08,Bronze
+1788,,Male,Lagos,2024-03-31,Bronze
+1789,38.0,Female,Remote/Other,2022-05-23,Bronze
+1790,49.0,Female,Takoradi,2022-10-18,Silver
+1791,16.0,Male,New York,2026-02-26,Bronze
+1792,35.0,Male,Tamale,2025-07-20,Bronze
+1793,32.0,Male,Nairobi,2022-03-04,Gold
+1794,41.0,Male,Nairobi,2022-07-07,Bronze
+1795,36.0,Female,Takoradi,2026-03-09,Silver
+1796,26.0,Female,Lagos,2024-12-22,Bronze
+1797,30.0,Female,Takoradi,2023-03-17,Bronze
+1798,25.0,Male,Accra,2024-02-10,Gold
+1799,,,,2024-05-09,Gold
+1800,34.0,Female,Tamale,2024-07-18,Bronze
+1801,55.0,Female,London,2023-11-30,Platinum
+1802,33.0,Female,Takoradi,2022-11-19,Gold
+1803,26.0,Female,Lagos,2024-01-28,Platinum
+1804,17.0,Female,Lagos,2023-10-01,Bronze
+1805,16.0,Male,Kumasi,2026-01-17,Bronze
+1806,17.0,Other,Kumasi,2023-10-27,Silver
+1807,37.0,Female,Tamale,2026-05-10,Silver
+1808,40.0,Female,Tamale,2025-03-08,Bronze
+1809,17.0,Male,Tamale,2025-05-06,Gold
+1810,44.0,Female,Nairobi,2022-06-23,Bronze
+1811,29.0,Female,Kumasi,2022-04-18,Silver
+1812,36.0,Male,Nairobi,2022-11-15,Bronze
+1813,52.0,Male,London,2022-11-19,Silver
+1814,44.0,Female,Takoradi,2026-03-26,Bronze
+1815,31.0,Female,New York,2025-06-19,Gold
+1816,24.0,Female,Kumasi,2022-04-12,Silver
+1817,16.0,Male,New York,2025-10-12,Gold
+1818,26.0,Female,Lagos,2022-06-17,Platinum
+1819,32.0,Male,Kumasi,2023-07-12,Silver
+1820,23.0,Male,London,2024-06-26,Platinum
+1821,33.0,Male,Kumasi,2025-09-17,Bronze
+1822,35.0,Male,Nairobi,2024-05-18,Bronze
+1823,32.0,Male,Takoradi,2024-09-21,Bronze
+1824,27.0,Male,Remote/Other,2025-05-28,Bronze
+1825,36.0,Male,Takoradi,2024-06-24,Gold
+1826,39.0,Male,Takoradi,2024-04-28,Bronze
+1827,22.0,Female,Lagos,2023-07-14,Silver
+1828,50.0,Female,London,2023-03-18,Silver
+1829,33.0,Male,New York,2026-03-27,Silver
+1830,34.0,Female,London,2024-11-15,Silver
+1831,42.0,Male,Remote/Other,2022-08-22,Gold
+1832,37.0,Female,Lagos,2023-12-08,Bronze
+1833,44.0,Male,Takoradi,2024-05-30,Bronze
+1834,37.0,Male,Nairobi,2022-08-16,Silver
+1835,27.0,Female,Lagos,2023-08-04,Silver
+1836,38.0,Female,Tamale,2025-10-20,Bronze
+1837,21.0,Female,Kumasi,2025-10-21,Gold
+1838,35.0,Female,London,2025-04-29,Bronze
+1839,34.0,Other,Lagos,2024-09-23,Bronze
+1840,32.0,Male,Tamale,2024-12-15,Bronze
+1841,33.0,Male,New York,2025-09-28,Silver
+1842,16.0,Male,Remote/Other,2023-09-24,Silver
+1843,28.0,Male,Remote/Other,2022-04-04,Bronze
+1844,35.0,Female,Takoradi,2023-03-28,Bronze
+1845,36.0,Female,Takoradi,2024-03-20,Gold
+1846,23.0,Male,Lagos,2025-05-12,Bronze
+1847,48.0,Female,Lagos,2022-04-23,Bronze
+1848,24.0,Female,Kumasi,2022-01-16,Silver
+1849,45.0,Male,Accra,2023-02-23,Bronze
+1850,,,New York,2023-09-10,Gold
+1851,27.0,Male,Takoradi,2023-03-09,Bronze
+1852,54.0,Male,Accra,2026-04-21,Silver
+1853,21.0,Male,Accra,2022-10-09,Silver
+1854,44.0,Female,Kumasi,2026-04-15,Gold
+1855,45.0,Male,Nairobi,2023-06-08,Bronze
+1856,27.0,Male,Nairobi,2023-08-16,Silver
+1857,49.0,Other,Takoradi,2023-11-03,Silver
+1858,31.0,Female,Tamale,2022-09-03,Silver
+1859,37.0,Female,Kumasi,2022-01-16,Silver
+1860,37.0,Male,Kumasi,2024-10-15,Silver
+1861,33.0,Male,London,2026-03-10,Platinum
+1862,43.0,Female,Accra,2024-05-31,Bronze
+1863,43.0,Male,London,2022-12-26,Bronze
+1864,16.0,Male,Accra,2022-09-22,Gold
+1865,48.0,Female,Nairobi,2024-02-18,Bronze
+1866,16.0,Female,Takoradi,2024-12-26,Platinum
+1867,45.0,Male,New York,2025-12-12,Silver
+1868,,,,2023-04-17,Silver
+1869,22.0,Male,Kumasi,2024-10-21,Bronze
+1870,29.0,Male,New York,2025-02-18,Bronze
+1871,22.0,Male,Lagos,2025-09-30,Silver
+1872,32.0,Male,New York,2023-12-27,Gold
+1873,31.0,Male,New York,2022-05-28,Platinum
+1874,43.0,Other,Nairobi,2024-03-24,Bronze
+1875,48.0,Female,Kumasi,2026-02-28,Bronze
+1876,49.0,Female,New York,2022-03-28,Bronze
+1877,28.0,Male,Nairobi,2024-06-12,Gold
+1878,32.0,Male,Nairobi,2022-02-08,Bronze
+1879,16.0,Male,New York,2024-07-30,Bronze
+1880,25.0,Male,Accra,2022-06-09,Bronze
+1881,45.0,Male,Kumasi,2023-10-04,Bronze
+1882,52.0,Female,Remote/Other,2025-03-25,Platinum
+1883,20.0,Female,New York,2024-05-29,Silver
+1884,27.0,Female,London,2025-03-20,Bronze
+1885,34.0,Female,London,2024-04-08,Bronze
+1886,37.0,Female,Lagos,2025-12-24,Bronze
+1887,25.0,Male,Kumasi,2025-08-04,Bronze
+1888,39.0,Male,Nairobi,2024-05-05,Bronze
+1889,29.0,Male,Takoradi,2023-08-16,Silver
+1890,34.0,Female,Tamale,2022-08-24,Bronze
+1891,40.0,Other,Kumasi,2024-04-09,Bronze
+1892,34.0,Male,Kumasi,2022-02-12,Bronze
+1893,29.0,Female,New York,2023-10-28,Gold
+1894,,Female,New York,2022-12-18,Silver
+1895,33.0,Male,Nairobi,2025-06-19,Silver
+1896,30.0,Male,Lagos,2024-07-31,Silver
+1897,,,,2025-11-13,Silver
+1898,52.0,Other,Tamale,2024-01-12,Bronze
+1899,40.0,Male,Tamale,2022-06-30,Platinum
+1900,31.0,Female,Lagos,2024-06-13,Bronze
+1901,42.0,Male,Accra,2022-08-05,Bronze
+1902,30.0,Female,Accra,2023-05-14,Gold
+1903,47.0,Male,Kumasi,2024-06-11,Bronze
+1904,38.0,Female,New York,2025-04-21,Platinum
+1905,33.0,Female,London,2024-03-31,Silver
+1906,39.0,Female,Remote/Other,2024-12-09,Gold
+1907,17.0,Female,Lagos,2022-06-11,Gold
+1908,22.0,Male,Kumasi,2024-03-21,Platinum
+1909,21.0,Female,London,2023-09-28,Gold
+1910,36.0,Male,New York,2026-03-08,Gold
+1911,53.0,Male,London,2023-11-27,Silver
+1912,59.0,Female,London,2023-03-30,Bronze
+1913,41.0,Male,Lagos,2023-11-14,Bronze
+1914,40.0,Female,Kumasi,2026-05-15,Silver
+1915,16.0,Other,Nairobi,2022-12-11,Platinum
+1916,28.0,Male,Tamale,2022-06-06,Silver
+1917,25.0,Female,Kumasi,2024-11-11,Gold
+1918,27.0,Male,Remote/Other,2025-07-20,Gold
+1919,32.0,Male,London,2022-08-22,Bronze
+1920,29.0,Male,Nairobi,2024-12-22,Bronze
+1921,,,,2024-11-10,Bronze
+1922,42.0,Female,Takoradi,2023-02-02,Bronze
+1923,22.0,Female,Tamale,2026-05-09,Silver
+1924,37.0,Other,Takoradi,2023-12-17,Platinum
+1925,57.0,Male,New York,2023-12-21,Gold
+1926,24.0,Male,Takoradi,2026-01-29,Bronze
+1927,16.0,Female,London,2025-08-14,Bronze
+1928,31.0,Female,London,2022-10-30,Bronze
+1929,46.0,Male,London,2023-04-29,Silver
+1930,56.0,Male,London,2022-07-30,Bronze
+1931,20.0,Female,Kumasi,2022-10-27,Bronze
+1932,39.0,Female,Takoradi,2023-06-09,Bronze
+1933,29.0,Male,Remote/Other,2023-02-09,Bronze
+1934,33.0,Female,Takoradi,2022-12-22,Gold
+1935,63.0,Female,Kumasi,2025-05-18,Bronze
+1936,17.0,Female,Remote/Other,2022-11-10,Bronze
+1937,37.0,Male,Remote/Other,2026-04-06,Bronze
+1938,39.0,Female,Tamale,2026-04-04,Bronze
+1939,46.0,Male,Remote/Other,2025-09-04,Silver
+1940,35.0,Male,Takoradi,2022-06-04,Silver
+1941,37.0,Female,London,2022-12-29,Silver
+1942,30.0,Female,London,2026-05-02,Silver
+1943,37.0,Male,New York,2025-07-10,Bronze
+1944,30.0,Female,Tamale,2024-10-08,Silver
+1945,41.0,Female,Takoradi,2024-08-08,Bronze
+1946,,,Takoradi,2026-03-26,Bronze
+1947,38.0,Female,Lagos,2025-02-28,Gold
+1948,34.0,Female,Accra,2026-04-06,Gold
+1949,46.0,Female,Takoradi,2025-04-01,Silver
+1950,33.0,Male,Nairobi,2024-07-08,Bronze
+1951,16.0,Male,Takoradi,2025-10-26,Bronze
+1952,48.0,Male,Lagos,2025-03-02,Platinum
+1953,24.0,Female,Remote/Other,2025-08-09,Bronze
+1954,27.0,Female,Kumasi,2025-07-25,Bronze
+1955,27.0,Male,Kumasi,2025-07-03,Bronze
+1956,49.0,Male,Nairobi,2023-10-24,Bronze
+1957,16.0,Female,Nairobi,2025-07-08,Bronze
+1958,69.0,Male,New York,2023-10-10,Silver
+1959,46.0,Female,Kumasi,2022-11-06,Silver
+1960,36.0,Male,Remote/Other,2024-06-19,Gold
+1961,33.0,Female,Kumasi,2022-05-20,Bronze
+1962,37.0,Female,Accra,2024-08-18,Bronze
+1963,40.0,Male,Kumasi,2024-06-24,Silver
+1964,41.0,Female,London,2025-07-17,Silver
+1965,40.0,Male,New York,2023-09-13,Silver
+1966,35.0,Female,Lagos,2023-07-17,Gold
+1967,32.0,Female,Nairobi,2025-04-26,Bronze
+1968,32.0,Male,Accra,2022-04-26,Gold
+1969,32.0,Female,Nairobi,2023-12-22,Silver
+1970,46.0,Female,New York,2024-11-05,Bronze
+1971,41.0,Male,Takoradi,2022-06-01,Gold
+1972,16.0,Male,Accra,2023-09-28,Silver
+1973,41.0,Female,Tamale,2024-08-03,Bronze
+1974,36.0,Female,Accra,2024-07-14,Bronze
+1975,34.0,Female,New York,2022-03-19,Bronze
+1976,30.0,Female,Lagos,2022-04-27,Silver
+1977,46.0,Female,Accra,2024-01-26,Bronze
+1978,44.0,Male,New York,2023-08-11,Bronze
+1979,25.0,Female,Remote/Other,2022-06-07,Bronze
+1980,38.0,Female,Kumasi,2025-08-13,Silver
+1981,23.0,Female,Remote/Other,2022-07-04,Gold
+1982,19.0,Male,New York,2025-06-13,Gold
+1983,27.0,Male,London,2025-05-01,Bronze
+1984,43.0,Male,Takoradi,2024-11-04,Gold
+1985,44.0,Male,Kumasi,2024-02-27,Silver
+1986,40.0,Male,London,2024-08-05,Gold
+1987,42.0,Female,Lagos,2025-04-03,Bronze
+1988,40.0,Female,Nairobi,2025-02-09,Bronze
+1989,27.0,Male,Tamale,2026-02-22,Gold
+1990,39.0,Female,Kumasi,2022-03-26,Bronze
+1991,43.0,Male,Remote/Other,2024-07-10,Silver
+1992,42.0,Male,Takoradi,2025-03-16,Gold
+1993,47.0,Male,London,2025-08-27,Gold
+1994,42.0,Female,New York,2023-01-21,Platinum
+1995,38.0,Male,Kumasi,2023-10-21,Silver
+1996,46.0,Male,Nairobi,2025-05-24,Bronze
+1997,34.0,Male,New York,2024-09-01,Bronze
+1998,24.0,Female,London,2024-10-23,Silver
+1999,32.0,Male,Takoradi,2022-11-05,Silver
+2000,26.0,Female,Accra,2022-05-07,Bronze
+934,16.0,Female,Takoradi,2023-06-14,Silver
+1460,41.0,Male,New York,2022-03-22,Platinum
+1339,30.0,Female,Takoradi,2025-07-07,Bronze
+1803,26.0,Female,Lagos,2024-01-28,Platinum
+264,23.0,Female,New York,2023-04-14,Bronze
+82,38.0,Male,Accra,2025-07-25,Silver
+340,28.0,Male,Takoradi,2026-05-27,Silver
+806,31.0,Female,London,2023-11-01,Platinum
+70,27.0,Male,Tamale,2022-05-23,Silver
+686,42.0,Male,Lagos,2022-04-13,Bronze
+1133,52.0,Female,London,2024-04-04,Silver
+444,33.0,Female,Lagos,2025-02-07,Bronze
+1267,,,,2024-11-05,Bronze
+1664,27.0,Female,Takoradi,2025-12-29,Silver
+783,38.0,Female,London,2022-12-05,Silver
+797,34.0,Female,Kumasi,2022-10-05,Platinum
+363,33.0,Male,Remote/Other,2022-04-13,Bronze
+731,36.0,Male,Remote/Other,2022-06-15,Silver
+703,26.0,Female,London,2024-05-23,Bronze
+84,28.0,Female,Kumasi,2022-11-30,Platinum
+169,31.0,Female,New York,2025-10-28,Bronze
+1626,46.0,Female,Accra,2022-02-02,Bronze
+1684,38.0,Female,Kumasi,2024-07-18,Gold
+382,27.0,Male,Takoradi,2025-03-31,Silver
+904,48.0,Female,Takoradi,2023-07-08,Bronze
